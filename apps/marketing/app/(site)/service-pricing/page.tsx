@@ -318,9 +318,9 @@ export default async function ServicePricingPage() {
               <h3 className="mt-3 text-[25px] font-bold tracking-[-0.045em]">5 inspections per property.</h3>
               <div className="mt-5 grid grid-cols-3 gap-3">
                 {[
-                  ['01', 'Entry'],
-                  ['01', 'Final'],
-                  ['03', 'Routine'],
+                  ['1', 'Entry'],
+                  ['1', 'Final'],
+                  ['3', 'Routine'],
                 ].map(([count, label]) => (
                   <div key={label} className="rounded-2xl border border-[#dfebe6] bg-white p-4 text-center">
                     <b className="block text-[28px] font-extrabold tracking-[-0.05em] text-[#0eaa7c]">{count}</b>
