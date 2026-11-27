@@ -20,7 +20,6 @@ const COLUMNS = [
     links: [
       { label: 'Inspection Only', href: siteLinks.inspections },
       { label: 'Full Service', href: siteLinks.fullService },
-      { label: 'Maintenance Support', href: siteLinks.propertyServices },
       { label: 'Pricing', href: siteLinks.pricing },
     ],
   },
@@ -45,13 +44,7 @@ const COLUMNS = [
 export async function SiteFooter() {
   const year = new Date().getFullYear();
   const region = regionFromHeader(await headers());
-  const columns = COLUMNS.map((column) => {
-    if (column.title !== 'Services' || offersServices(region)) return column;
-    return {
-      ...column,
-      links: column.links.filter((link) => link.href === siteLinks.pricing),
-    };
-  });
+  const columns = COLUMNS.filter((column) => column.title !== 'Services' || offersServices(region));
   const home = withRegion(region, '/#top');
 
   return (
@@ -72,7 +65,7 @@ export async function SiteFooter() {
           <a href={home} aria-label="CROSSUB home" className="inline-block rounded-md">
             <Wordmark className="h-11 brightness-0 invert" />
           </a>
-          <p className="mt-4 max-w-[240px] text-[15px] leading-[1.5] text-white/80">
+          <p className="mt-5 max-w-[28ch] text-[15px] leading-[1.5] text-white/80">
             Free Software. Free AI. Your Way to Manage.
           </p>
           <div className="mt-8 space-y-5 text-[15px] leading-[1.6]">

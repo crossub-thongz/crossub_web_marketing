@@ -1,4 +1,4 @@
-import { ArrowRight, ClipboardCheck, CreditCard, FileText, MessageCircle, Users, Wrench } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, ClipboardCheck, CreditCard, FileText, MessageCircle, Users, Wrench } from 'lucide-react';
 
 import { PrimaryLink, SecondaryLink } from '@/components/site/buttons';
 import { AiControl, PlatformShowcase, WhyShowcase } from '@/components/site/home-carousels';
@@ -59,26 +59,33 @@ export function HomePage({ region = 'AU' }: { region?: RegionCode }) {
   const software = withRegion(region, siteLinks.software);
   return (
     <main id="main">
-      <section className="-mt-[8vh] overflow-hidden bg-[radial-gradient(circle_at_50%_18%,_#E7FBF4_0%,_#ffffff_46%)] px-6 pt-8 pb-16 md:px-10 md:pt-10 md:pb-20">
-        <div className="@container mx-auto w-full max-w-[1480px] text-center">
-          <img src="/brand/cros.png" alt="" className="mx-auto h-16 w-auto" />
-          <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-[#24C68D] px-4 py-1.5 text-[14px] font-semibold text-white">
+      <section className="-mt-[8vh] px-6 pt-6 pb-16 md:px-10 md:pt-8 md:pb-20">
+        <div className="@container mx-auto w-full max-w-[1080px] rounded-[28px] bg-[#F3FBF8] px-6 py-12 text-center sm:px-10 md:py-16">
+          <p className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#0eaa7c]">
             <span aria-hidden>✦</span>
             Powered by CROS AI
           </p>
-          <h1 className="mt-5 text-[clamp(32px,4.2cqw,64px)] leading-[1.05] font-bold tracking-[-0.045em] text-[#171E4B]">
+          <h1 className="mt-5 text-[clamp(34px,4.6cqw,60px)] leading-[1.05] font-bold tracking-[-0.045em] text-[#171E4B]">
             Free Property Management Software
           </h1>
-          <p className="mt-4 text-[clamp(22px,3vw,36px)] leading-[1.15] font-bold tracking-[-0.03em] text-[#24C68D]">
+          <p className="mt-3 text-[clamp(26px,3.4cqw,44px)] leading-[1.12] font-bold tracking-[-0.04em] text-[#0eaa7c]">
             Free Software. Free AI. Your Way to Manage.
           </p>
-          <p className="mx-auto mt-4 max-w-[760px] text-[17px] leading-[1.6] text-[#62697C] sm:text-[18px]">
+          <p className="mx-auto mt-5 max-w-[680px] text-[16px] leading-[1.6] text-[#63746e] sm:text-[18px]">
             Manage your properties, automate everyday tasks and grow your agency with free software,
             built-in AI and optional professional support.
           </p>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-            <PrimaryLink href={startFree}>Start for free</PrimaryLink>
-            <SecondaryLink href={bookDemo}>Watch a demo</SecondaryLink>
+            <PrimaryLink href={startFree} className="gap-1.5 rounded-xl bg-[#0eaa7c] shadow-none hover:bg-[#0c946c]">
+              Start for free
+              <ArrowUpRight className="size-4" aria-hidden />
+            </PrimaryLink>
+            <SecondaryLink
+              href={bookDemo}
+              className="rounded-xl border-[#d7e3de] text-[#17332e] hover:bg-white"
+            >
+              Watch a demo
+            </SecondaryLink>
           </div>
         </div>
       </section>
