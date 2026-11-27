@@ -17,7 +17,7 @@ import { regionFromHeader, registerHref } from '@/lib/regions';
 import { company, isExternalHref, siteLinks } from '@/lib/site-links';
 
 export const metadata: Metadata = {
-  title: 'Inspection Only | CROSSUB',
+  title: 'Professional Property Inspection Services | CROSSUB',
   description:
     'Paid on-site ingoing, routine, outgoing and open inspections for agencies, with photos, branded reports and follow-up in the CROSSUB platform.',
 };

@@ -7,7 +7,7 @@ import { offersServices, regionFromHeader } from '@/lib/regions';
 import { company } from '@/lib/site-links';
 
 export const metadata: Metadata = {
-  title: 'FAQs | CROSSUB',
+  title: 'Frequently Asked Questions | CROSSUB',
   description:
     'Frequently asked questions about CROSSUB software, CROS AI, the inspection app, and professional services.',
 };

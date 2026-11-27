@@ -27,12 +27,13 @@ const HOUSE = [
   ['2 bedrooms', '$130'],
   ['3 bedrooms', '$150'],
   ['4 bedrooms', '$165'],
+  ['5 bedrooms', 'By quotation'],
   ['6+ bedrooms', 'By quotation'],
 ] as const;
 
 function PriceTable({ title, rows }: { title: string; rows: readonly (readonly [string, string])[] }) {
   return (
-    <div className="overflow-hidden rounded-[15px] border border-[#dfebe6] bg-white">
+    <div className="flex h-full flex-col overflow-hidden rounded-[15px] border border-[#dfebe6] bg-white">
       <h3 className="min-h-[67px] px-[19px] py-[19px] pb-[17px] text-[14px] font-bold tracking-[-0.02em]">{title}</h3>
       <table className="w-full border-collapse text-[13px]">
         <thead>
@@ -83,45 +84,40 @@ export function InspectionPrices() {
         })}
       </div>
 
-      {tab === 'entry' ? (
-        <div>
-          <div className="grid gap-[15px] md:grid-cols-2">
+      <div className="relative">
+        <div className={tab === 'entry' ? undefined : 'invisible'} inert={tab !== 'entry'}>
+          <div className="grid items-stretch gap-[15px] md:grid-cols-2">
             <PriceTable title="Apartment · Unit · Townhouse · Studio" rows={APARTMENT} />
             <PriceTable title="House" rows={HOUSE} />
           </div>
-          <p className="mt-[17px] text-[12px] leading-[1.6] text-[#788780]">
-            The supplied House schedule does not list a 5-bedroom rate. Please request a quote for unlisted
-            configurations.
-          </p>
         </div>
-      ) : null}
 
-      {tab === 'routine' ? (
-        <div className="mt-0 flex flex-col items-start justify-between gap-5 rounded-[14px] border border-[#d5e9df] bg-[#f7fcf9] p-[22px] sm:flex-row sm:items-center">
-          <div>
-            <strong className="text-[15px]">Routine inspections</strong>
-            <small className="mt-[5px] block text-[#63746e]">Routine inspection rates are available on request.</small>
+        {tab === 'routine' ? (
+          <div className="absolute inset-0 flex flex-col items-start justify-center rounded-[14px] border border-[#d5e9df] bg-[#f7fcf9] p-[22px]">
+            <h3 className="text-[16px] font-bold tracking-[-0.02em]">Routine inspection</h3>
+            <p className="mt-2 text-[14px] leading-[1.65] text-[#63746e]">
+              Current rates to be confirmed. Please refer to the approved inspection price schedule.
+            </p>
+            <a
+              href={`mailto:${company.salesEmail}`}
+              className="mt-4 inline-flex items-center justify-center rounded-[10px] border border-[#dfebe6] bg-white px-5 py-[13px] text-[13px] font-bold hover:bg-[#ecfaf4]"
+            >
+              Ask for a quote ↗
+            </a>
           </div>
-          <a
-            href={`mailto:${company.salesEmail}`}
-            className="inline-flex items-center justify-center rounded-[10px] border border-[#dfebe6] px-5 py-[13px] text-[13px] font-bold hover:bg-[#ecfaf4]"
-          >
-            Ask for a quote ↗
-          </a>
-        </div>
-      ) : null}
+        ) : null}
 
-      {tab === 'open' ? (
-        <div className="flex flex-col items-start justify-between gap-5 rounded-[14px] border border-[#d5e9df] bg-[#f7fcf9] p-[22px] sm:flex-row sm:items-center">
-          <div>
-            <strong className="text-[15px]">Open home inspection</strong>
-            <small className="mt-[5px] block text-[#63746e]">Per scheduled open inspection event.</small>
+        {tab === 'open' ? (
+          <div className="absolute inset-0 flex flex-col items-center justify-center rounded-[14px] border border-[#d5e9df] bg-[#f7fcf9] px-6 py-10 text-center">
+            <span className="text-[11px] font-extrabold tracking-[0.15em] text-[#008e67] uppercase">
+              Open home inspection
+            </span>
+            <div className="mt-3 text-[40px] font-extrabold tracking-[-0.05em]">
+              $55 <small className="text-[13px] font-medium tracking-normal text-[#63746e]">/ inspection · ex GST</small>
+            </div>
           </div>
-          <div className="text-[26px] font-extrabold tracking-[-0.04em] whitespace-nowrap">
-            $55 <small className="text-[12px] font-medium tracking-normal text-[#63746e]">ex GST</small>
-          </div>
-        </div>
-      ) : null}
+        ) : null}
+      </div>
     </div>
   );
 }

@@ -6,7 +6,7 @@ import { ContactStrip, DualActions } from '@/components/site/page-frame';
 import { company, isExternalHref, siteLinks } from '@/lib/site-links';
 
 export const metadata: Metadata = {
-  title: 'Full Service | CROSSUB',
+  title: 'Outsourced Property Management Services | CROSSUB',
   description:
     'Paid day-to-day property management support for agencies: leasing, inspections, maintenance and admin, on the same CROSSUB records. Fee is 30% of the agency’s PM fee.',
 };

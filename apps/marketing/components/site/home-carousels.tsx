@@ -207,56 +207,9 @@ const WHY = [
   },
 ] as const;
 
-function CountUp({ value, suffix, active }: { value: number; suffix: string; active: boolean }) {
-  const [shown, setShown] = useState(0);
-
-  useEffect(() => {
-    if (!active) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setShown(value);
-      return;
-    }
-    const start = performance.now();
-    let frame = 0;
-    const tick = (now: number) => {
-      const progress = Math.min(1, (now - start) / 1100);
-      const eased = 1 - (1 - progress) ** 3;
-      setShown(Math.round(value * eased));
-      if (progress < 1) frame = requestAnimationFrame(tick);
-    };
-    frame = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frame);
-  }, [active, value]);
-
-  return (
-    <>
-      {shown}
-      {suffix}
-    </>
-  );
-}
-
 export function WhyShowcase() {
-  const root = useRef<HTMLDivElement>(null);
-  const [active, setActive] = useState(false);
-
-  useEffect(() => {
-    const node = root.current;
-    if (!node) return;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry?.isIntersecting) return;
-        setActive(true);
-        observer.disconnect();
-      },
-      { threshold: 0.35 },
-    );
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, []);
-
   return (
-    <div ref={root} className="mx-auto mt-12 grid max-w-[1480px] items-stretch gap-4 sm:grid-cols-2 xl:grid-cols-4">
+    <div className="mx-auto mt-12 grid max-w-[1480px] items-stretch gap-4 sm:grid-cols-2 xl:grid-cols-4">
       {WHY.map((card) => (
         <article
           key={card.rest}
@@ -274,7 +227,7 @@ export function WhyShowcase() {
           />
           <div className="relative px-4 py-6">
             <p className="text-[40px] leading-none font-bold tracking-[-0.04em] sm:text-[48px]">
-              <CountUp value={card.value} suffix={card.suffix} active={active} />
+              {`${card.value}${card.suffix}`}
             </p>
             <p className="mx-auto mt-2 max-w-[18ch] text-[14px] leading-[1.25] font-semibold sm:text-[16px]">
               {card.label}

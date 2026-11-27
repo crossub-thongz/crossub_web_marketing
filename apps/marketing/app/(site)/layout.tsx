@@ -16,7 +16,7 @@ const manrope = Manrope({
   display: 'swap',
 });
 
-const title = 'CROSSUB | Free property management software';
+const title = 'Free Property Management Software | CROSSUB';
 const description =
   'Free property management software for your agency, powered by AI. Add Inspection Only or Full Service support whenever you need it.';
 
