@@ -69,12 +69,12 @@ export function HomePage({ region = 'AU' }: { region?: RegionCode }) {
           <h1 className="mt-5 text-[clamp(32px,4.2cqw,64px)] leading-[1.05] font-bold tracking-[-0.045em] text-[#171E4B]">
             Free Property Management Software
           </h1>
-          <p className="mt-5 text-[18px] font-semibold text-[#171E4B] sm:text-[20px]">
+          <p className="mt-4 text-[clamp(22px,3vw,36px)] leading-[1.15] font-bold tracking-[-0.03em] text-[#24C68D]">
             Free Software. Free AI. Your Way to Manage.
           </p>
-          <p className="mx-auto mt-3 max-w-[760px] text-[17px] leading-[1.6] text-[#62697C] sm:text-[18px]">
-            Manage properties, streamline everyday tasks and keep your agency in control with free
-            software and expert AI built in support when you need it.
+          <p className="mx-auto mt-4 max-w-[760px] text-[17px] leading-[1.6] text-[#62697C] sm:text-[18px]">
+            Manage your properties, automate everyday tasks and grow your agency with free software,
+            built-in AI and optional professional support.
           </p>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <PrimaryLink href={startFree}>Start for free</PrimaryLink>

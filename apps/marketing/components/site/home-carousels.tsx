@@ -1,6 +1,6 @@
 'use client';
 
-import { Check, Home, PenLine, Settings } from 'lucide-react';
+import { Check, Home, LifeBuoy, Monitor, PenLine, Settings, ShieldCheck, Sparkles } from 'lucide-react';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 
 function Dots({
@@ -178,63 +178,40 @@ export function AiControl() {
 
 const WHY = [
   {
-    rest: '/home/why-card-1.png',
-    hover: '/home/why-card-1-hover.png',
-    value: 6,
-    suffix: '',
-    label: 'years of full-service Australian property expertise.',
+    title: '$0 Software Subscription',
+    body: 'No monthly software subscription fees.',
+    icon: Monitor,
   },
   {
-    rest: '/home/why-card-2.png',
-    hover: '/home/why-card-2-hover.png',
-    value: 90,
-    suffix: '%',
-    label: 'Ease of use and admin',
+    title: 'Built-in AI',
+    body: 'AI integrated into everyday workflows.',
+    icon: Sparkles,
   },
   {
-    rest: '/home/why-card-3.png',
-    hover: '/home/why-card-3-hover.png',
-    value: 91,
-    suffix: '%',
-    label: 'Minimize time',
+    title: 'Your Rent Roll. Your Control.',
+    body: 'Your client relationships remain yours.',
+    icon: ShieldCheck,
   },
   {
-    rest: '/home/why-card-4.png',
-    hover: '/home/why-card-4-hover.png',
-    value: 100,
-    suffix: '%',
-    label: 'Data Control & Privacy',
+    title: 'Flexible Professional Support',
+    body: 'Additional services whenever you need them.',
+    icon: LifeBuoy,
   },
 ] as const;
 
 export function WhyShowcase() {
   return (
-    <div className="mx-auto mt-12 grid max-w-[1480px] items-stretch gap-4 sm:grid-cols-2 xl:grid-cols-4">
-      {WHY.map((card) => (
-        <article
-          key={card.rest}
-          className="group relative flex aspect-[481/361] items-center justify-center overflow-hidden rounded-[28px] bg-[#194878] text-center text-white shadow-[0_0_0_rgba(13,255,128,0)] transition-[background-color,box-shadow] duration-300 ease-out hover:bg-[#25C68D] hover:shadow-[0_0_28px_#0DFF80] motion-reduce:transition-none"
-        >
-          <img
-            src={card.rest}
-            alt=""
-            className="pointer-events-none absolute top-1/2 left-1/2 h-[122%] w-[122%] max-w-none -translate-x-1/2 -translate-y-1/2 object-cover transition-opacity duration-300 ease-out group-hover:opacity-0 motion-reduce:transition-none"
-          />
-          <img
-            src={card.hover}
-            alt=""
-            className="pointer-events-none absolute top-1/2 left-1/2 h-[122%] w-[122%] max-w-none -translate-x-1/2 -translate-y-1/2 object-cover opacity-0 transition-opacity duration-300 ease-out group-hover:opacity-100 motion-reduce:transition-none"
-          />
-          <div className="relative px-4 py-6">
-            <p className="text-[40px] leading-none font-bold tracking-[-0.04em] sm:text-[48px]">
-              {`${card.value}${card.suffix}`}
-            </p>
-            <p className="mx-auto mt-2 max-w-[18ch] text-[14px] leading-[1.25] font-semibold sm:text-[16px]">
-              {card.label}
-            </p>
-          </div>
-        </article>
-      ))}
+    <div className="mx-auto mt-12 grid max-w-[1100px] items-stretch gap-4 sm:grid-cols-2">
+      {WHY.map((card) => {
+        const Icon = card.icon;
+        return (
+          <article key={card.title} className="rounded-[24px] border border-[#171E4B]/10 bg-white p-6 text-left">
+            <Icon className="size-6 text-[#24C68D]" aria-hidden />
+            <h3 className="mt-4 text-[20px] font-bold tracking-[-0.03em] text-[#171E4B]">{card.title}</h3>
+            <p className="mt-2 text-[16px] leading-[1.5] text-[#62697C]">{card.body}</p>
+          </article>
+        );
+      })}
     </div>
   );
 }
