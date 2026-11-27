@@ -172,11 +172,13 @@ export default async function ServicePricingPage() {
               <p className="leading-[1.65] text-[#63746e]">
                 Our inspectors visit the property and prepare the report. You manage everything else.
               </p>
-              <div className="mt-4 mb-[5px] text-[32px] font-extrabold tracking-[-0.06em]">
-                <small className="text-[13px] font-medium tracking-normal text-[#63746e]">From </small>
-                $75 <small className="text-[13px] font-medium tracking-normal text-[#63746e]">/ inspection</small>
+              <div className="mt-4 flex flex-wrap items-baseline gap-x-2">
+                <div className="text-[32px] font-extrabold tracking-[-0.06em]">
+                  <small className="text-[13px] font-medium tracking-normal text-[#63746e]">From </small>
+                  $75 <small className="text-[13px] font-medium tracking-normal text-[#63746e]">/ inspection</small>
+                </div>
+                <span className="text-[12px] text-[#7d8984]">Ex GST</span>
               </div>
-              <p className="text-[12px] text-[#7d8984]">Ex GST</p>
               <ul className="mt-[22px] mb-auto text-[14px]">
                 {['Entry and Final inspections', 'Routine inspections', 'Open home inspections', 'Pay per booking'].map(
                   (item) => (
@@ -200,10 +202,12 @@ export default async function ServicePricingPage() {
               <p className="leading-[1.65] text-[#63746e]">
                 We work alongside your agency to support day-to-day property management operations.
               </p>
-              <div className="mt-4 mb-[5px] text-[32px] font-extrabold tracking-[-0.06em]">
-                30% <small className="text-[13px] font-medium tracking-normal text-[#63746e]">of your PM fee</small>
+              <div className="mt-4 flex flex-wrap items-baseline gap-x-2">
+                <div className="text-[32px] font-extrabold tracking-[-0.06em]">
+                  30% <small className="text-[13px] font-medium tracking-normal text-[#63746e]">of your PM fee</small>
+                </div>
+                <span className="text-[12px] text-[#7d8984]">+ GST</span>
               </div>
-              <p className="text-[12px] text-[#7d8984]">+ GST</p>
               <ul className="mt-[22px] mb-auto text-[14px]">
                 {[
                   'Day-to-day tenancy communication',
