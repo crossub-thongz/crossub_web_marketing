@@ -197,7 +197,17 @@ export function SiteHeader() {
         Skip to content
       </a>
       <div className="relative mx-auto flex h-[72px] w-full max-w-[1480px] items-center justify-between gap-6 px-6 md:px-10">
-        <a href={withRegion(region, '/#top')} aria-label="CROSSUB home" className="shrink-0 rounded-md">
+        <a
+          href={withRegion(region, siteLinks.home)}
+          aria-label="CROSSUB home"
+          className="relative z-20 shrink-0 rounded-md"
+          onClick={(event) => {
+            if (path !== '/') return;
+            event.preventDefault();
+            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+          }}
+        >
           <Wordmark priority className={overLaser && !open ? 'brightness-0 invert' : undefined} />
         </a>
 

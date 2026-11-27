@@ -107,17 +107,17 @@ export function PeekCarousel({
 const AI_STEPS = [
   {
     title: 'AI reads the request',
-    body: 'Understands emails, tenant messages, photos, inspection notes and maintenance details.',
+    body: 'Understands emails, tenant messages, inspection notes and maintenance requests.',
     image: '/home/events.jpg?v=2',
   },
   {
     title: 'AI prepares the work',
-    body: 'Run your own portfolio with AI-powered workflows for properties, leasing, maintenance, inspections and communication.',
+    body: 'Prepares drafts, organises information and recommends the next steps across your property management workflows.',
     image: '/home/crm-b.jpg?v=2',
   },
   {
     title: 'Your team decides',
-    body: 'Let our experienced team support your agency’s day-to-day property management.',
+    body: 'Review, approve or adjust proposed actions before execution where approval is required. Your agency stays in control.',
     image: '/home/dashboard.jpg?v=2',
   },
 ] as const;
@@ -178,63 +178,41 @@ export function AiControl() {
 
 const WHY = [
   {
-    rest: '/home/why-card-1.png',
-    hover: '/home/why-card-1-hover.png',
-    value: 6,
-    suffix: '',
-    label: 'years of full-service Australian property expertise.',
+    lead: '$0',
+    title: 'Software subscription',
+    body: 'No software subscription fee under our current offering.',
   },
   {
-    rest: '/home/why-card-2.png',
-    hover: '/home/why-card-2-hover.png',
-    value: 90,
-    suffix: '%',
-    label: 'Ease of use and admin',
+    lead: '2019',
+    title: 'Built from real experience',
+    body: 'Founded with hands-on property management expertise.',
   },
   {
-    rest: '/home/why-card-3.png',
-    hover: '/home/why-card-3-hover.png',
-    value: 91,
-    suffix: '%',
-    label: 'Minimize time',
+    lead: 'AI included',
+    title: 'Intelligence built in',
+    body: 'Access currently available CROS AI features for free.',
   },
   {
-    rest: '/home/why-card-4.png',
-    hover: '/home/why-card-4-hover.png',
-    value: 100,
-    suffix: '%',
-    label: 'Data Control & Privacy',
+    lead: 'Your choice',
+    title: 'No mandatory paid services',
+    body: 'Manage independently or add professional support.',
   },
 ] as const;
 
 export function WhyShowcase() {
   return (
-    <div className="mx-auto mt-12 grid max-w-[1480px] items-stretch gap-4 sm:grid-cols-2 xl:grid-cols-4">
-      {WHY.map((card) => (
-        <article
-          key={card.rest}
-          className="group relative flex aspect-[481/361] items-center justify-center overflow-hidden rounded-[28px] bg-[#194878] text-center text-white shadow-[0_0_0_rgba(13,255,128,0)] transition-[background-color,box-shadow] duration-300 ease-out hover:bg-[#25C68D] hover:shadow-[0_0_28px_#0DFF80] motion-reduce:transition-none"
-        >
-          <img
-            src={card.rest}
-            alt=""
-            className="pointer-events-none absolute top-1/2 left-1/2 h-[122%] w-[122%] max-w-none -translate-x-1/2 -translate-y-1/2 object-cover transition-opacity duration-300 ease-out group-hover:opacity-0 motion-reduce:transition-none"
-          />
-          <img
-            src={card.hover}
-            alt=""
-            className="pointer-events-none absolute top-1/2 left-1/2 h-[122%] w-[122%] max-w-none -translate-x-1/2 -translate-y-1/2 object-cover opacity-0 transition-opacity duration-300 ease-out group-hover:opacity-100 motion-reduce:transition-none"
-          />
-          <div className="relative px-4 py-6">
-            <p className="text-[40px] leading-none font-bold tracking-[-0.04em] sm:text-[48px]">
-              {`${card.value}${card.suffix}`}
+    <div className="mx-auto mt-12 max-w-[920px] rounded-[28px] border border-[#e4eeea] bg-white px-6 py-8 sm:px-10 sm:py-10">
+      <div className="grid gap-x-12 gap-y-10 sm:grid-cols-2">
+        {WHY.map((item) => (
+          <article key={item.lead}>
+            <p className="text-[36px] leading-none font-bold tracking-[-0.04em] text-[#0eaa7c] sm:text-[44px]">
+              {item.lead}
             </p>
-            <p className="mx-auto mt-2 max-w-[18ch] text-[14px] leading-[1.25] font-semibold sm:text-[16px]">
-              {card.label}
-            </p>
-          </div>
-        </article>
-      ))}
+            <h3 className="mt-4 text-[18px] font-bold text-[#171E4B]">{item.title}</h3>
+            <p className="mt-1 max-w-[34ch] text-[15px] leading-[1.5] text-[#63746e]">{item.body}</p>
+          </article>
+        ))}
+      </div>
     </div>
   );
 }

@@ -71,9 +71,10 @@ export function HomePage({ region = 'AU' }: { region?: RegionCode }) {
           <p className="mt-3 text-[clamp(26px,3.4cqw,44px)] leading-[1.12] font-bold tracking-[-0.04em] text-[#0eaa7c]">
             Free Software. Free AI. Your Way to Manage.
           </p>
-          <p className="mx-auto mt-5 max-w-[680px] text-[16px] leading-[1.6] text-[#63746e] sm:text-[18px]">
-            Manage your properties, automate everyday tasks and grow your agency with free software,
-            built-in AI and optional professional support.
+          <p className="mx-auto mt-5 max-w-[760px] text-[16px] leading-[1.6] text-[#63746e] sm:text-[18px]">
+            Manage your rent roll, leasing, inspections, maintenance, and client communications—all
+            on one free platform. Designed for real estate agencies, it features CROS AI and offers
+            optional professional services.
           </p>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <PrimaryLink href={startFree} className="gap-1.5 rounded-xl bg-[#0eaa7c] shadow-none hover:bg-[#0c946c]">

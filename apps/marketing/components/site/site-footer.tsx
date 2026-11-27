@@ -45,7 +45,7 @@ export async function SiteFooter() {
   const year = new Date().getFullYear();
   const region = regionFromHeader(await headers());
   const columns = COLUMNS.filter((column) => column.title !== 'Services' || offersServices(region));
-  const home = withRegion(region, '/#top');
+  const home = withRegion(region, '/');
 
   return (
     <footer className="relative bg-[#194778] text-white">
