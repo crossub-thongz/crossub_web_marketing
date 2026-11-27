@@ -25,9 +25,9 @@ const NAV = [
     links: [
       { href: siteLinks.inspections, label: 'Inspection Service' },
       { href: siteLinks.fullService, label: 'Full Service' },
-      { href: siteLinks.pricing, label: 'Pricing' },
     ],
   },
+  { label: 'Pricing', href: siteLinks.pricing },
   {
     label: 'Company',
     links: [
@@ -173,8 +173,9 @@ export function SiteHeader() {
     if (label === 'Home') return path === '/';
     if (label === 'CROS AI') return path === siteLinks.software;
     if (label === 'Services') {
-      return ([siteLinks.inspections, siteLinks.fullService, siteLinks.pricing] as readonly string[]).includes(path);
+      return ([siteLinks.inspections, siteLinks.fullService] as readonly string[]).includes(path);
     }
+    if (label === 'Pricing') return path === siteLinks.pricing;
     if (label === 'Company') return path === siteLinks.about;
     return path === siteLinks.help || path === siteLinks.privacy || path === '/terms';
   };

@@ -66,13 +66,9 @@ export function HomePage({ region = 'AU' }: { region?: RegionCode }) {
             <span aria-hidden>✦</span>
             Powered by CROS AI
           </p>
-          <h1 className="mt-5 text-[clamp(11px,3.05cqw,58px)] leading-[1.05] font-bold tracking-[-0.045em] whitespace-nowrap text-[#171E4B]">
-            Simplify Your Property Management Software
+          <h1 className="mt-5 text-[clamp(32px,4.2cqw,64px)] leading-[1.05] font-bold tracking-[-0.045em] text-[#171E4B]">
+            Free Property Management Software
           </h1>
-          <p className="mt-2 text-[clamp(32px,5.2cqw,76px)] leading-none text-[#24C68D]">
-            <span className="mr-[0.28em] font-medium italic">with</span>
-            <span className="font-bold tracking-[-0.04em]">CROS AI</span>
-          </p>
           <p className="mt-5 text-[18px] font-semibold text-[#171E4B] sm:text-[20px]">
             Free Software. Free AI. Your Way to Manage.
           </p>

@@ -102,7 +102,7 @@ export function InspectionPrices() {
               href={`mailto:${company.salesEmail}`}
               className="mt-4 inline-flex items-center justify-center rounded-[10px] border border-[#dfebe6] bg-white px-5 py-[13px] text-[13px] font-bold hover:bg-[#ecfaf4]"
             >
-              Ask for a quote ↗
+              Ask for a quote
             </a>
           </div>
         ) : null}

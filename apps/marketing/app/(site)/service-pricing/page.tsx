@@ -100,7 +100,7 @@ export default async function ServicePricingPage() {
 
   return (
     <main className="bg-white text-[15px] text-[#17332e]">
-      <section className="bg-[radial-gradient(ellipse_at_50%_4%,#e7faf1,transparent_55%)] px-6 py-16 text-center md:px-10 md:py-20">
+      <section className="-mt-[8vh] bg-[radial-gradient(ellipse_at_50%_4%,#e7faf1,transparent_55%)] px-6 pt-8 pb-16 text-center md:px-10 md:pt-10 md:pb-20">
         <div className="mx-auto max-w-[1180px]">
           <span className={eyebrow}>Simple, transparent pricing</span>
           <h1 className="mx-auto mt-[18px] max-w-[900px] text-[clamp(42px,5vw,65px)] leading-[1.11] font-bold tracking-[-0.045em]">
@@ -134,7 +134,7 @@ export default async function ServicePricingPage() {
               Manage your rent roll with your own team. No paid professional service required.
             </p>
             <a className={`${primaryButton} mt-6`} href={startFree} rel="noopener noreferrer">
-              Get started — free ↗
+              Get started — free
             </a>
             <p className="mt-[13px] text-[12px] leading-[1.6] text-[#7d8984]">
               No software subscription fee under our current offering. Third-party charges may apply.
@@ -188,7 +188,7 @@ export default async function ServicePricingPage() {
                 )}
               </ul>
               <a className={`${ghostButton} mt-[25px] self-start`} href="#inspection-prices">
-                View inspection prices ↓
+                View inspection prices
               </a>
             </article>
 
@@ -218,7 +218,7 @@ export default async function ServicePricingPage() {
                 ))}
               </ul>
               <a className={`${ghostButton} mt-[25px] self-start`} href="#full-inclusions">
-                View Full Service details ↓
+                View Full Service details
               </a>
             </article>
           </div>
@@ -322,7 +322,7 @@ export default async function ServicePricingPage() {
                   ['01', 'Final'],
                   ['03', 'Routine'],
                 ].map(([count, label]) => (
-                  <div key={label} className="rounded-2xl border border-[#dfebe6] bg-white p-4">
+                  <div key={label} className="rounded-2xl border border-[#dfebe6] bg-white p-4 text-center">
                     <b className="block text-[28px] font-extrabold tracking-[-0.05em] text-[#0eaa7c]">{count}</b>
                     <span className="text-[14px] font-bold">{label}</span>
                   </div>
@@ -338,7 +338,7 @@ export default async function ServicePricingPage() {
                 Letting, maintenance work and other agreed services are charged separately where applicable.
               </p>
               <a className={`${ghostButton} mt-auto self-start pt-5`} href={`mailto:${company.salesEmail}`}>
-                Talk to sales ↗
+                Talk to sales
               </a>
             </div>
           </div>
@@ -375,7 +375,7 @@ export default async function ServicePricingPage() {
           </h2>
           <PricingFaqs items={FAQS} />
           <a className="mt-6 inline-flex font-bold text-[#0eaa7c]" href={helpHref}>
-            Visit our Help Centre ↗
+            Visit our Help Centre
           </a>
         </div>
       </section>
@@ -391,10 +391,10 @@ export default async function ServicePricingPage() {
           <p className="mb-[26px] text-[#63746e]">Start managing your properties your way.</p>
           <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
             <a className={primaryButton} href={startFree} rel="noopener noreferrer">
-              Start for free ↗
+              Start for free
             </a>
             <a className={ghostButton} href={`mailto:${company.salesEmail}`}>
-              Talk to sales ↗
+              Talk to sales
             </a>
           </div>
         </div>
