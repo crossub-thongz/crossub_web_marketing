@@ -331,7 +331,7 @@ export function MeetCrosSections() {
               />
             </div>
             {CALLOUTS.map((item) => (
-              <Callout key={item.label} {...item} />
+              <Callout key={`${item.label}-${item.className}`} {...item} />
             ))}
             <p className="absolute right-0 bottom-2 z-30 max-w-[230px] text-right text-[15px] leading-snug font-semibold">
               Your routine inspection is scheduled.
