@@ -116,6 +116,12 @@ export default async function InspectionsPage() {
             and open inspections, then the photos, notes and report stay on the property. Your
             agency can also run the same tools without booking a CROSSUB inspector.
           </p>
+          <p className="mt-4 max-w-[520px] text-[16px] leading-[1.6] text-[#62697C]">
+            <span className="font-semibold text-[#171E4B]">On-site service area:</span> Eligible
+            locations in New South Wales, Australia.{' '}
+            <span className="font-semibold text-[#171E4B]">Free software:</span> Available to
+            eligible agencies in Australia and New Zealand.
+          </p>
           <div className="mt-8 flex flex-col gap-3 sm:max-w-[280px]">
             <ForestLink href={register}>
               Book an Inspection
@@ -140,11 +146,7 @@ export default async function InspectionsPage() {
             )}
           </ul>
           <p className="mt-5 text-[15px] text-[#62697C]">
-            It sits under{' '}
-            <a className="font-semibold text-[#24C68D]" href={siteLinks.propertyServices}>
-              Property Services
-            </a>
-            , and the fee is on{' '}
+            The fee is on{' '}
             <a className="font-semibold text-[#24C68D]" href={siteLinks.pricing}>
               Service Pricing
             </a>
@@ -419,8 +421,8 @@ export default async function InspectionsPage() {
               a: 'No. The software and the inspection tools are free to use yourselves. Sending a CROSSUB inspector is Inspection Only, and that visit is paid. It is not the Full Service fee.',
             },
             {
-              q: 'Which areas do you cover?',
-              a: `On-site inspections are arranged from the North Sydney office, ${company.street}, ${company.locality}. The team supports agencies in New South Wales, Victoria and Queensland. Tell us the suburb when you book and we will confirm we can attend.`,
+              q: 'Where are on-site inspections available?',
+              a: 'CROSSUB’s paid Inspection Only service is currently available in eligible locations in New South Wales, Australia. Please provide the property suburb so we can confirm availability before a visit is booked. CROSSUB’s free property management software is available to eligible agencies in Australia and New Zealand.',
             },
             {
               q: 'How quickly will I receive the report?',

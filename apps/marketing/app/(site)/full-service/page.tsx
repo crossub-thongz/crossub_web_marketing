@@ -37,7 +37,7 @@ const SERVICES = [
   },
   {
     title: 'Inspections',
-    body: 'Open homes, ingoing, routine and outgoing inspections — arranged, attended and reported, including long-distance properties.',
+    body: 'Open homes, ingoing, routine and outgoing inspections — arranged, attended and reported for eligible properties in New South Wales.',
     icon: Check,
   },
   {
@@ -71,6 +71,10 @@ const ONBOARDING = [
 ] as const;
 
 const FAQS = [
+  {
+    q: 'Where is Full Service available?',
+    a: 'Full Service is currently available to eligible agencies managing properties in New South Wales, Australia. Please provide the property suburb so we can confirm availability before onboarding.',
+  },
   {
     q: 'Will CROSSUB speak directly to my landlords?',
     a: 'No. Landlord communication stays with your agency. CROSSUB works behind the scenes, under your agency brand for relevant tenant-facing communication, and the team is local rather than offshore.',
@@ -118,6 +122,17 @@ export default function FullServicePage() {
             maintenance and admin are handled by a local team, on the same records as the free
             software. Landlord conversations stay with your agency. There is no lock-in contract.
           </p>
+          <div className="mt-6 max-w-[640px] space-y-3 text-[16px] leading-[1.6] text-[#62697C]">
+            <p>
+              <span className="font-semibold text-[#171E4B]">Service area.</span> CROSSUB’s paid
+              Full Service is currently available in eligible locations in New South Wales,
+              Australia. Please provide the property suburb so we can confirm availability.
+            </p>
+            <p>
+              CROSSUB’s free property management software is available to eligible agencies in
+              Australia and New Zealand.
+            </p>
+          </div>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <DualActions
               primaryHref={siteLinks.bookDemo}

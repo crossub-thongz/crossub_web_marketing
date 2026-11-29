@@ -15,7 +15,9 @@ These Terms of Use ("Terms") are issued by **CROSSUB Property Management Pty Ltd
 
 **Full Service:** Optional property management support is available only following a separate acceptance or service agreement that describes the responsibilities, authority, scope and fees.
 
-Crossub currently intends to offer Self-Manage software in **Australia and New Zealand**, while **Inspection Only and Full Service are offered only to eligible customers in New South Wales, Australia**, unless expressly stated otherwise. We may restrict features or onboarding based on location, legal eligibility and availability.
+**Software:** The free Self-Manage software is available to eligible agencies in Australia and New Zealand, subject to applicable feature availability and these Terms.
+
+**On-site services:** Inspection Only and Full Service are currently available only in eligible locations in New South Wales, Australia. Please provide the property suburb so we can confirm service availability. Each paid service requires separate acceptance and is subject to its applicable scope, pricing and service agreement. We may restrict features or onboarding based on location, legal eligibility and availability.
 
 ## 2. Accounts and permitted use
 

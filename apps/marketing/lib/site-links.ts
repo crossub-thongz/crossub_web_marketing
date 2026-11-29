@@ -7,9 +7,8 @@ const env = (name: string, fallback: string): string =>
 
 export const siteLinks = {
   home: '/',
-  software: '/software',
-  ai: '/software#ai',
-  propertyServices: '/property-services',
+  software: '/cros-ai',
+  ai: '/cros-ai#ai',
   inspections: '/inspections',
   fullService: '/full-service',
   pricing: '/service-pricing',

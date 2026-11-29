@@ -106,14 +106,14 @@ export default async function AboutPage() {
     { title: 'CROS AI', href: software, icon: '/about/icon-cros.png' },
     {
       title: 'Free Real Market Data Access, alongside Inspection Services',
-      href: withRegion(region, '/software#ai'),
+      href: withRegion(region, siteLinks.ai),
       icon: '/about/icon-data.png',
     },
     ...(servicesOffered
       ? [
           {
             title: 'Approved Maintenance Providers',
-            href: withRegion(region, siteLinks.propertyServices),
+            href: withRegion(region, siteLinks.fullService),
             icon: '/about/icon-wrench.png',
           },
           {

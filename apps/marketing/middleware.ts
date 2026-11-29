@@ -87,6 +87,12 @@ export async function middleware(request: NextRequest) {
   if (regionMatch) {
     const region = regionMatch[1].toUpperCase() as RegionCode;
     const rest = regionMatch[2] ? barePath(regionMatch[2]) : '/';
+    if (rest === '/software') {
+      return rememberCountry(redirectTo(request, `/${region}/cros-ai`, region, 308), request, country);
+    }
+    if (rest === '/property-services') {
+      return rememberCountry(redirectTo(request, `/${region}`, region, 308), request, country);
+    }
     if (!isPathAllowed(region, rest)) {
       return rememberCountry(redirectTo(request, `/${region}`, region, 307), request, country);
     }
@@ -103,13 +109,22 @@ export async function middleware(request: NextRequest) {
     return rememberCountry(response, request, country);
   }
 
+  if (pathname === '/software') {
+    const region = suggestedRegion(request.cookies.get(REGION_COOKIE)?.value?.toUpperCase(), country);
+    return rememberCountry(redirectTo(request, `/${region}/cros-ai`, region, 308), request, country);
+  }
+
+  if (pathname === '/property-services') {
+    const region = suggestedRegion(request.cookies.get(REGION_COOKIE)?.value?.toUpperCase(), country);
+    return rememberCountry(redirectTo(request, `/${region}`, region, 308), request, country);
+  }
+
   if (!isPathAllowed('AU', pathname) && !isPathAllowed('NZ', pathname) && pathname !== '/') {
     const known =
       pathname === '/inspections' ||
       pathname === '/full-service' ||
-      pathname === '/property-services' ||
       pathname === '/service-pricing' ||
-      pathname === '/software' ||
+      pathname === '/cros-ai' ||
       pathname === '/about' ||
       pathname === '/help' ||
       pathname === '/privacy' ||

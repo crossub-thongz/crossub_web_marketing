@@ -1,8 +1,8 @@
 'use client';
 
-import { ChevronDown, Menu, X } from 'lucide-react';
+import { ChevronDown, Globe, Menu, X } from 'lucide-react';
 import { usePathname } from 'next/navigation';
-import { useEffect, useId, useRef, useState } from 'react';
+import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 
 import { PrimaryLink } from '@/components/site/buttons';
 import { Wordmark } from '@/components/site/logo';
@@ -71,10 +71,15 @@ export function SiteHeader() {
   const [loginOpen, setLoginOpen] = useState(false);
   const loginRef = useRef<HTMLDivElement>(null);
   const [scrolled, setScrolled] = useState(false);
-  const [overLaser, setOverLaser] = useState(pathname === siteLinks.software);
+  const [overLaser, setOverLaser] = useState(stripRegion(pathname) === siteLinks.software);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
   const navRef = useRef<HTMLElement>(null);
+  const barRef = useRef<HTMLDivElement>(null);
+  const logoRef = useRef<HTMLAnchorElement>(null);
+  const navMeasureRef = useRef<HTMLDivElement>(null);
+  const actionsMeasureRef = useRef<HTMLDivElement>(null);
+  const [compact, setCompact] = useState(false);
   const menuId = useId();
 
   useEffect(() => {
@@ -85,7 +90,7 @@ export function SiteHeader() {
   }, []);
 
   useEffect(() => {
-    if (pathname !== siteLinks.software) {
+    if (stripRegion(pathname) !== siteLinks.software) {
       setOverLaser(false);
       return;
     }
@@ -138,6 +143,39 @@ export function SiteHeader() {
       document.removeEventListener('mousedown', onPointer);
     };
   }, [menu]);
+
+  useLayoutEffect(() => {
+    const bar = barRef.current;
+    if (!bar) return;
+    const check = () => {
+      const logo = logoRef.current;
+      const navEl = navMeasureRef.current;
+      const actionsEl = actionsMeasureRef.current;
+      if (!logo || !navEl || !actionsEl) return;
+      const style = getComputedStyle(bar);
+      const inner = bar.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+      const side = Math.max(logo.offsetWidth, actionsEl.offsetWidth);
+      const clearance = 24;
+      const limit = inner - side * 2 - clearance * 2;
+      setCompact(navEl.offsetWidth > limit);
+    };
+    check();
+    const observer = new ResizeObserver(check);
+    observer.observe(bar);
+    if (navMeasureRef.current) observer.observe(navMeasureRef.current);
+    if (actionsMeasureRef.current) observer.observe(actionsMeasureRef.current);
+    if (logoRef.current) observer.observe(logoRef.current);
+    return () => observer.disconnect();
+  }, [pathname, overLaser]);
+
+  useEffect(() => {
+    if (compact) {
+      setMenu(null);
+      setLoginOpen(false);
+      return;
+    }
+    setOpen(false);
+  }, [compact]);
 
   useEffect(() => {
     if (!open) return;
@@ -196,8 +234,40 @@ export function SiteHeader() {
       >
         Skip to content
       </a>
-      <div className="relative mx-auto flex h-[72px] w-full max-w-[1480px] items-center justify-between gap-6 px-6 md:px-10">
+      <div
+        ref={barRef}
+        className="relative mx-auto flex h-[72px] w-full max-w-[1480px] items-center justify-between gap-6 px-6 md:px-10"
+      >
+        <div className="pointer-events-none invisible absolute top-0 left-0 w-max" aria-hidden>
+          <div
+            ref={navMeasureRef}
+            className={cn(
+              'flex w-max items-center gap-8 text-[17px] font-medium whitespace-nowrap',
+              overLaser && 'gap-6 px-6',
+            )}
+          >
+            {nav.map((item) => (
+              <span key={item.label} className="inline-flex items-center gap-1">
+                {item.label}
+                {isMenu(item) ? <ChevronDown className="size-4" /> : null}
+              </span>
+            ))}
+          </div>
+          <div ref={actionsMeasureRef} className="flex w-max items-center gap-3">
+            <span className="inline-flex h-11 items-center gap-1.5 px-3 text-[15px] font-semibold">
+              <Globe className="size-4" />
+              {region}
+              <ChevronDown className="size-4" />
+            </span>
+            <span className="inline-flex h-12 items-center px-7 text-[15px] font-semibold">Start for free</span>
+            <span className="inline-flex h-11 items-center gap-1 px-4 text-[15px] font-semibold">
+              Log in
+              <ChevronDown className="size-4" />
+            </span>
+          </div>
+        </div>
         <a
+          ref={logoRef}
           href={withRegion(region, siteLinks.home)}
           aria-label="CROSSUB home"
           className="relative z-20 shrink-0 rounded-md"
@@ -214,7 +284,8 @@ export function SiteHeader() {
         <nav
           ref={navRef}
           className={cn(
-            'absolute top-1/2 left-1/2 hidden -translate-x-1/2 -translate-y-1/2 items-center gap-8 lg:flex',
+            'absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 items-center gap-8',
+            compact ? 'hidden' : 'flex',
             overLaser &&
               !open &&
               'gap-6 rounded-full bg-[#07141C]/75 px-6 py-2.5 shadow-[0_10px_28px_rgba(0,0,0,0.4)] ring-1 ring-white/20 backdrop-blur-md',
@@ -285,7 +356,7 @@ export function SiteHeader() {
           })}
         </nav>
 
-        <div className="hidden items-center gap-3 lg:flex">
+        <div className={cn('items-center gap-3', compact ? 'hidden' : 'flex')}>
           <RegionSelector tone={overLaser && !open ? 'laser' : 'default'} />
           <PrimaryLink href={startFree}>Start for free</PrimaryLink>
           <div
@@ -339,7 +410,8 @@ export function SiteHeader() {
           ref={buttonRef}
           type="button"
           className={cn(
-            'inline-flex size-11 items-center justify-center rounded-full lg:hidden',
+            'size-11 items-center justify-center rounded-full',
+            compact ? 'inline-flex' : 'hidden',
             overLaser && !open ? 'text-white' : 'text-[#171E4B]',
           )}
           aria-expanded={open}
@@ -351,11 +423,11 @@ export function SiteHeader() {
         </button>
       </div>
 
-      {open ? (
+      {compact && open ? (
         <div
           id={menuId}
           ref={panelRef}
-          className="border-t border-[#171E4B]/8 bg-white px-5 py-4 lg:hidden"
+          className="border-t border-[#171E4B]/8 bg-white px-5 py-4"
         >
           <nav className="flex flex-col" aria-label="Mobile">
             <div className="border-b border-[#171E4B]/6 py-2">

@@ -44,7 +44,7 @@ export const REGION_COOKIE = 'crossub_region';
 export const IP_COUNTRY_COOKIE = 'crossub_ip_country';
 export const REGION_HEADER = 'x-crossub-region';
 
-const PUBLIC_PATHS = new Set(['/', '/software', '/about', '/help', '/privacy', '/terms', '/book-a-demo']);
+const PUBLIC_PATHS = new Set(['/', '/cros-ai', '/about', '/help', '/privacy', '/terms', '/book-a-demo']);
 
 export function enabledRegions() {
   return (Object.values(REGIONS) as (typeof REGIONS)[RegionCode][]).filter((region) => region.enabled);
@@ -84,7 +84,7 @@ export function isPathAllowed(region: RegionCode, pathname: string): boolean {
   if (PUBLIC_PATHS.has(path)) return true;
   if (path === '/inspections') return config.inspectionService;
   if (path === '/full-service') return config.fullManagement;
-  if (path === '/property-services' || path === '/service-pricing') {
+  if (path === '/service-pricing') {
     return config.inspectionService || config.fullManagement;
   }
   return false;

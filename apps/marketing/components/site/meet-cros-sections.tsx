@@ -29,21 +29,21 @@ const FLOWS = [
 
 const STEPS = [
   {
-    title: 'User asks',
-    body: 'CROS automatically handling the input and found',
+    title: 'You tell CROS what you need',
+    body: 'CROS finds the relevant information and prepares the next steps',
   },
   {
-    title: 'Reviews & Validation',
-    body: 'CROS handling and arranged tasks in 2s',
+    title: 'Review and approve',
+    body: 'Review the recommendation and approve the next step',
   },
   {
-    title: 'Ready for your decision',
-    body: 'CROS completed arranged in 1.5s',
+    title: 'Ready to proceed',
+    body: 'CROS coordinates approved or authorised tasks',
   },
 ] as const;
 
 const CALLOUTS = [
-  { label: 'Already arranged', count: '6', className: 'top-[2%] left-[34%]' },
+  { label: 'Scheduled', count: '6', className: 'top-[2%] left-[34%]' },
   { label: 'Coming up', count: '0', className: 'top-[12%] right-0' },
   {
     label: 'Needs your decision',
@@ -62,38 +62,36 @@ const JOBS: {
   lines: string[];
 }[] = [
   {
-    tag: '[COMPLETED]',
+    tag: '[READY FOR REVIEW]',
     title: 'Miller Street\nMaintenance',
     icons: [Wrench, ClipboardList],
     lines: [
-      'Request: Processed 3 Vendor Quotes Compared.',
-      'Best Value Auto-Selected.',
-      '[Draft Approval Email Generated & Sent]',
-      'Status: Automatically resolved & tenant scheduled.',
+      '3 vendor quotes compared.',
+      'Recommended option ready for your review.',
+      'Approval email drafted — awaiting your approval.',
+      'Status: Awaiting approval. Tenant booking not yet confirmed.',
     ],
   },
   {
-    tag: '[COMPLETED]',
+    tag: '[READY FOR REVIEW]',
     title: 'Rent Review\n5% increase',
     icons: [Home, BarChart3],
     lines: [
-      '15 Units: Initialized.',
-      'Regional Market Comparables Analyzed.',
-      '[Proposal Drafted & Ready for Approval]',
-      'Portfolio: Market data analysis applied.',
+      'Rent review workflow prepared for 15 properties.',
+      'Regional market comparables analysed.',
+      'Proposal drafted and ready for approval.',
+      'Market data analysed. Recommendations prepared for review.',
     ],
   },
   {
-    tag: '[AUTO-RESPOND]',
-    title: '12 Tenant\nInquiry handled',
+    tag: '[INQUIRIES TRIAGED]',
+    title: '12 tenant\ninquiries',
     icons: [Mail, Phone],
     lines: [
-      'Emails answered & replied.',
-      'Channel: Email & SMS. Routine queries processed.',
-      'Lease Quotation | Repaired | General Inquiry',
-      '[Multiple Property Viewing Slots Booked]',
-      'Key Dates Calendar Synchronized.',
-      'Immediate Tenant Engagement.',
+      'Sorted by type.',
+      'Replies drafted and ready for review.',
+      'Viewing times identified — ready to confirm.',
+      'Key dates prepared for your calendar.',
     ],
   },
 ];
@@ -247,12 +245,13 @@ export function MeetCrosSections() {
               MEET CROS
             </h2>
             <p className="mt-5 text-[17px] leading-[1.55] text-[#3d4654] sm:text-[18px]">
-              Total Property Management Autonomy. Not assistance, Total execution.
-              <span className="mt-1 block">
-                CROS is your tireless, human-like admin, handling all PM tasks with hyper-accuracy.
+              <span className="block font-semibold text-[#172033]">
+                More than assistance. Work, ready to move.
               </span>
-              <span className="mt-1 block">
-                Fire the busywork. Fire the middleman, We don&apos;t just &apos;help&apos; - we execute.
+              <span className="mt-2 block">
+                CROS takes care of the admin around property management: gathering information,
+                preparing recommendations and drafts, and coordinating authorised tasks. Your team
+                stays in control of approvals and decisions that need human judgement.
               </span>
             </p>
           </div>
@@ -294,7 +293,7 @@ export function MeetCrosSections() {
                 href="#arranged"
                 className="mx-auto mt-6 flex w-fit items-center gap-1 text-[13px] font-medium text-[#3d4654]"
               >
-                Discover more CROS will do for you
+                See how CROS helps your team
                 <ArrowRight className="size-3.5" aria-hidden />
               </a>
             </div>
@@ -305,13 +304,14 @@ export function MeetCrosSections() {
       </section>
 
       <section id="arranged" className="overflow-hidden bg-[#071018] px-6 py-20 text-white md:px-10 md:py-28">
-        <div className="mx-auto grid max-w-[1180px] items-center gap-10 lg:grid-cols-[minmax(220px,320px)_minmax(0,1fr)] lg:gap-8">
+        <div className="mx-auto grid max-w-[1180px] items-center gap-10 lg:grid-cols-[minmax(260px,420px)_minmax(0,1fr)] lg:gap-8">
           <div>
             <h2 className="text-[clamp(32px,4vw,48px)] leading-[1.05] font-bold tracking-[-0.04em]">
-              CROS arranged it all for you
+              See what&apos;s scheduled and what needs your attention
             </h2>
-            <p className="mt-4 max-w-[320px] text-[18px] leading-snug text-white/80">
-              Don&apos;t run the software. Let CROS run it for you.
+            <p className="mt-4 max-w-[340px] text-[18px] leading-snug text-white/80">
+              CROS helps organise upcoming work, while your team stays in control of decisions and
+              approvals.
             </p>
           </div>
 
@@ -319,7 +319,7 @@ export function MeetCrosSections() {
             <div className="absolute top-8 left-0 z-10 w-[78%] -rotate-[2.5deg] rounded-[28px] bg-[#d9fff2] p-2 shadow-[0_0_0_1px_rgba(180,255,230,0.7),0_0_36px_rgba(90,255,200,0.45)]">
               <img
                 src="/meet-cros/events.png"
-                alt="Upcoming events summarised by CROS, with inspections already arranged"
+                alt="Upcoming events summarised by CROS, with inspections scheduled"
                 className="block h-auto w-full rounded-[22px] bg-[#f4fbf8]"
               />
             </div>
@@ -334,9 +334,9 @@ export function MeetCrosSections() {
               <Callout key={item.label} {...item} />
             ))}
             <p className="absolute right-0 bottom-2 z-30 max-w-[230px] text-right text-[15px] leading-snug font-semibold">
-              CROS arranged for your
+              Your routine inspection is scheduled.
               <span className="mt-1 block text-[13px] font-medium text-white/75">
-                Routine inspection, scheduled and in progress.
+                CROS is helping coordinate the next steps.
               </span>
             </p>
           </div>
@@ -352,7 +352,7 @@ export function MeetCrosSections() {
               className="size-14 shrink-0 rounded-full object-cover ring-2 ring-[#67f6e4] ring-offset-2 ring-offset-black"
             />
             <p className="text-[16px] font-medium sm:text-[20px]">
-              Cros, handle maintenance, rent reviews and tenant inquiries.
+              CROS helps coordinate maintenance, prepare rent review recommendations and draft tenant replies.
             </p>
           </div>
 
@@ -388,7 +388,7 @@ export function MeetCrosSections() {
       <section className="bg-white px-6 py-20 text-center md:py-28">
         <div className="mx-auto size-16" data-asset-slot="cta-mascot" />
         <h2 className="mt-4 text-[clamp(32px,4vw,48px)] font-bold tracking-[-0.04em] text-[#3DDC97]">
-          Less admin. CROS managed.
+          Less admin. More work moved forward.
         </h2>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <PrimaryLink href={registerHref(region)}>Start for free</PrimaryLink>

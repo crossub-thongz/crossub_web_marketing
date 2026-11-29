@@ -28,7 +28,7 @@ const SCENES = [
     decisionMeta: 'Rent 1 review — 454 Tenant Self Routine Street 3.24',
     decisionAlert: 'Agent review required',
     decisionBody: 'Market range is ready. Confirm the proposed rent, or send it back.',
-    decisionAction: 'Ready for your decision',
+    decisionAction: 'Ready to proceed',
   },
   {
     found: 'Found 3 maintenance jobs',

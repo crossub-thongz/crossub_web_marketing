@@ -7,6 +7,8 @@
 
 We aim to comply with applicable privacy laws, including the Privacy Act 1988 (Cth) and the Australian Privacy Principles and, where applicable, the New Zealand Privacy Act 2020. Where an agency uses Crossub to manage information about other people, that agency remains responsible for its own privacy obligations and instructions to Crossub, subject to any applicable agreement and law.
 
+**Service availability.** The free Self-Manage software is available to eligible agencies in Australia and New Zealand. Paid Inspection Only and Full Service are currently available only in eligible locations in New South Wales, Australia. Please provide the property suburb to confirm availability of on-site services.
+
 ## 1. Information we collect
 
 Depending on how the Platform is used, information may include:
@@ -111,7 +113,7 @@ Users may manage certain cookies through their browser settings. Disabling essen
 
 ## 10. New Zealand users
 
-Crossub's Self-Manage software may be made available to users in New Zealand. Availability of software does not mean that Crossub provides local licensed property management, trust account, legal or compliance advice. Crossub's Inspection Only and Full Service offerings are currently intended for eligible customers in **New South Wales, Australia**, unless Crossub expressly confirms otherwise. New Zealand users should consider their obligations under New Zealand law, including privacy and tenancy requirements.
+Crossub's free Self-Manage software is available to eligible users in New Zealand, subject to applicable feature availability. Software availability does not mean that Crossub provides local on-site services, licensed property management, trust account services, legal advice or compliance advice in New Zealand. Paid Inspection Only and Full Service are currently available only in eligible locations in New South Wales, Australia, unless Crossub expressly confirms otherwise. New Zealand users should consider their obligations under New Zealand law, including privacy and tenancy requirements.
 
 ## 11. Changes to this Policy
 

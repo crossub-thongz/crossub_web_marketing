@@ -16,7 +16,7 @@ const MANAGE = [
   {
     title: 'CROSSUB-Approved Maintenance Providers',
     body: 'Connect with reliable, platform-approved maintenance providers whenever you need support. From everyday repairs to ongoing maintenance, CROSSUB helps your agency keep work moving.',
-    href: siteLinks.propertyServices,
+    href: siteLinks.fullService,
     icon: Wrench,
     tile: 'bg-[#E7FBF4] text-[#24C68D]',
   },
@@ -233,7 +233,7 @@ export function HomePage({ region = 'AU' }: { region?: RegionCode }) {
             <img
               src="/home/inspection-panel.jpg"
               alt="CROS INSPECT inspection list"
-              className="mx-auto w-full max-w-[380px] rounded-[24px] shadow-[0_24px_60px_rgba(0,0,0,0.3)]"
+              className="site-card-front relative z-[2] mx-auto w-full max-w-[380px] rounded-[24px] shadow-[0_24px_60px_rgba(0,0,0,0.3)]"
             />
           </div>
         </div>
@@ -324,11 +324,9 @@ export function HomePage({ region = 'AU' }: { region?: RegionCode }) {
       <section id="ai" className="scroll-mt-28 bg-[#F4F6F8] px-6 py-16 md:px-10 md:py-24">
         <div className="mx-auto w-full max-w-[1480px]">
           <div className="mx-auto max-w-4xl text-center">
-            <h2 className="text-[40px] leading-[1.08] font-bold tracking-[-0.03em] text-[#171E4B] sm:text-[52px]">
-              <span className="inline-flex items-center justify-center gap-3">
-                <img src="/home/ai-clear.png" alt="" className="h-16 w-auto sm:h-20" />
-                does the preparation.
-              </span>
+            <img src="/home/ai-clear.png" alt="" className="mx-auto h-16 w-auto sm:h-20" />
+            <h2 className="mt-4 text-[40px] leading-[1.08] font-bold tracking-[-0.03em] text-[#171E4B] sm:text-[52px]">
+              CROS does the preparation.{' '}
               <span className="mt-1 block">Your team stays in control.</span>
             </h2>
             <p className="mt-4 text-[16px] font-semibold text-[#24C68D]">Built-in intelligence</p>
@@ -362,8 +360,7 @@ export function HomePage({ region = 'AU' }: { region?: RegionCode }) {
       <section id="support" className="scroll-mt-28 bg-[#F4F6F8] px-6 py-16 md:px-10 md:py-24">
         <div className="mx-auto w-full max-w-[1100px] text-center">
           <h2 className="text-[40px] leading-[1.05] font-bold tracking-[-0.03em] text-[#171E4B] sm:text-[52px]">
-            Everything your property management needs.
-            <span className="block">In one place.</span>
+            Everything your property management team needs, in one place.
           </h2>
           {servicesOffered ? (
             <>
@@ -416,8 +413,8 @@ export function HomePage({ region = 'AU' }: { region?: RegionCode }) {
       <section className="px-6 pt-16 pb-28 text-center md:px-10 md:pt-24 md:pb-36">
         <img src="/brand/cros.png" alt="" className="mx-auto w-32" />
         <h2 className="mt-2 text-[44px] leading-[1.05] font-bold tracking-[-0.03em] text-[#24C68D] sm:text-[64px]">
-          Start FREE today.
-          <span className="block">Grow with us, your way.</span>
+          Start free today.{' '}
+          <span className="block">Grow your way.</span>
         </h2>
         <p className="mt-4 text-[18px] text-[#62697C]">
           Free software, with expert support when you need it.
