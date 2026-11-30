@@ -1,6 +1,14 @@
 import { NextResponse, type NextRequest } from 'next/server';
 
-import { IP_COUNTRY_COOKIE, REGION_COOKIE, REGION_HEADER, isPathAllowed, type RegionCode } from '@/lib/regions';
+import {
+  CROS_AI_PATH,
+  IP_COUNTRY_COOKIE,
+  REGION_COOKIE,
+  REGION_HEADER,
+  canonicalPublicPath,
+  isPathAllowed,
+  type RegionCode,
+} from '@/lib/regions';
 
 const COOKIE_OPTIONS = {
   path: '/',
@@ -87,8 +95,9 @@ export async function middleware(request: NextRequest) {
   if (regionMatch) {
     const region = regionMatch[1].toUpperCase() as RegionCode;
     const rest = regionMatch[2] ? barePath(regionMatch[2]) : '/';
-    if (rest === '/software') {
-      return rememberCountry(redirectTo(request, `/${region}/cros-ai`, region, 308), request, country);
+    const canonical = canonicalPublicPath(rest);
+    if (canonical === CROS_AI_PATH && rest !== CROS_AI_PATH) {
+      return rememberCountry(redirectTo(request, `/${region}${CROS_AI_PATH}`, region, 308), request, country);
     }
     if (rest === '/property-services') {
       return rememberCountry(redirectTo(request, `/${region}`, region, 308), request, country);
@@ -97,11 +106,12 @@ export async function middleware(request: NextRequest) {
       return rememberCountry(redirectTo(request, `/${region}`, region, 307), request, country);
     }
     if (regionMatch[1] !== region) {
-      const canonical = `/${region}${rest === '/' ? '' : rest}`;
-      return rememberCountry(redirectTo(request, canonical, region, 308), request, country);
+      const canonicalRegion = `/${region}${rest === '/' ? '' : rest}`;
+      return rememberCountry(redirectTo(request, canonicalRegion, region, 308), request, country);
     }
     const url = request.nextUrl.clone();
-    url.pathname = rest;
+    // The app route is the lowercase folder. The address bar stays `/Cros-AI`.
+    url.pathname = rest === CROS_AI_PATH ? '/cros-ai' : rest;
     const headers = new Headers(request.headers);
     headers.set(REGION_HEADER, region);
     const response = NextResponse.rewrite(url, { request: { headers } });
@@ -109,9 +119,9 @@ export async function middleware(request: NextRequest) {
     return rememberCountry(response, request, country);
   }
 
-  if (pathname === '/software') {
+  if (canonicalPublicPath(pathname) === CROS_AI_PATH) {
     const region = suggestedRegion(request.cookies.get(REGION_COOKIE)?.value?.toUpperCase(), country);
-    return rememberCountry(redirectTo(request, `/${region}/cros-ai`, region, 308), request, country);
+    return rememberCountry(redirectTo(request, `/${region}${CROS_AI_PATH}`, region, 308), request, country);
   }
 
   if (pathname === '/property-services') {
@@ -124,7 +134,7 @@ export async function middleware(request: NextRequest) {
       pathname === '/inspections' ||
       pathname === '/full-service' ||
       pathname === '/service-pricing' ||
-      pathname === '/cros-ai' ||
+      pathname.toLowerCase() === '/cros-ai' ||
       pathname === '/about' ||
       pathname === '/help' ||
       pathname === '/privacy' ||

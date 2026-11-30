@@ -18,7 +18,7 @@ export function MeetCrosHero() {
           <h1 className="text-[clamp(42px,5.4vw,72px)] leading-[0.98] font-bold tracking-[-0.04em] [text-shadow:0_0_2px_#041018,0_2px_16px_rgba(4,16,24,0.95),0_0_36px_rgba(4,16,24,0.8)]">
             CROS AI
             <span className="mt-3 block text-[clamp(22px,2.8vw,40px)] leading-[1.15] tracking-[-0.03em]">
-              PROPERTY MANAGEMENT, WITH YOUR TEAM IN CONTROL
+              for Property Management
             </span>
           </h1>
           <div className="mx-auto mt-7 inline-flex max-w-full items-center rounded-full border border-[#67f6e4] bg-[#04141c]/80 py-1.5 pr-6 pl-1.5 shadow-[0_0_0_1px_rgba(103,246,228,0.35),0_0_36px_rgba(94,255,226,0.55)] sm:pr-8">
@@ -28,7 +28,7 @@ export function MeetCrosHero() {
               className="mr-3 size-12 shrink-0 rounded-full object-cover ring-2 ring-[#7CFFE8] sm:size-14"
             />
             <p className="text-left text-[15px] font-medium sm:text-[20px]">
-              Tell CROS what you need. <span className="font-bold">Get the next steps ready.</span>
+              Get more done with CROS AI.
             </p>
           </div>
         </div>
@@ -59,12 +59,12 @@ export function MeetCrosHero() {
             />
             <div className="relative z-20 mb-2 max-w-[460px] lg:absolute lg:bottom-[22%] lg:left-0 lg:mb-0">
               <h2 className="text-[clamp(32px,3.4vw,48px)] leading-[1.05] font-bold tracking-[-0.03em] [text-shadow:0_2px_16px_rgba(4,16,24,0.85)]">
-                CROS moves property management work forward.
+                CROS AI helps your team move property management work forward.
               </h2>
               <p className="mt-4 max-w-[460px] text-[18px] leading-[1.5] text-white/90 sm:text-[20px] [text-shadow:0_2px_12px_rgba(4,16,24,0.85)]">
-                CROS helps your team manage properties, leasing, inspections and maintenance. It
-                finds relevant information, prepares next steps and coordinates tasks within the
-                permissions you set. Your team reviews and approves important decisions.
+                It can find information, organise records, prepare drafts and recommend next steps.
+                CROS can carry out tasks within the permissions your agency sets. Your team reviews
+                and approves actions where approval is required.
               </p>
               <a
                 href={startFree}

@@ -13,7 +13,7 @@ import {
 import type { ReactNode } from 'react';
 
 import { ContactStrip } from '@/components/site/page-frame';
-import { regionFromHeader, registerHref } from '@/lib/regions';
+import { regionFromHeader, registerHref, withRegion } from '@/lib/regions';
 import { company, isExternalHref, siteLinks } from '@/lib/site-links';
 
 export const metadata: Metadata = {
@@ -195,7 +195,7 @@ export default async function InspectionsPage() {
               What we take off your plate
             </p>
             <h2 className="mt-4 text-[44px] leading-[1.02] font-bold tracking-[-0.03em] sm:text-[56px]">
-              Every inspection.
+              Every inspection.{' '}
               <span className="block text-[#24C68D]">One reliable team.</span>
             </h2>
           </div>
@@ -277,9 +277,9 @@ export default async function InspectionsPage() {
           <div>
             <p className="text-[15px] font-semibold text-[#24C68D]">More than an inspection</p>
             <h2 className="mt-4 text-[44px] leading-[1.02] font-bold tracking-[-0.03em] sm:text-[52px]">
-              Your agency.
+              Your agency.{' '}
               <br />
-              Your branding.
+              Your brand.{' '}
               <span className="block text-[#24C68D]">Our team.</span>
             </h2>
             <p className="mt-5 max-w-[520px] text-[17px] leading-[1.65] text-[#62697C]">
@@ -346,7 +346,7 @@ export default async function InspectionsPage() {
               Powered by CROS
             </p>
             <h2 className="mt-4 text-[40px] leading-[1.05] font-bold tracking-[-0.03em] sm:text-[48px]">
-              Great inspections.
+              Great inspections.{' '}
               <span className="block text-[#24C68D]">Smarter follow-through.</span>
             </h2>
             <p className="mt-5 max-w-[480px] text-[16px] leading-[1.65] text-white/80">
@@ -357,7 +357,7 @@ export default async function InspectionsPage() {
               Your team can also use CROS and the inspection software without booking our inspectors.
             </p>
             <a
-              href={siteLinks.software}
+              href={withRegion(region, siteLinks.software)}
               className="mt-8 inline-flex h-12 items-center gap-2 rounded-2xl bg-[#24C68D] px-5 text-[15px] font-semibold text-white hover:bg-[#1AAB78]"
             >
               Meet CROS

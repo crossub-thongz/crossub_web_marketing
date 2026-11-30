@@ -29,16 +29,16 @@ const FLOWS = [
 
 const STEPS = [
   {
-    title: 'You tell CROS what you need',
-    body: 'CROS finds the relevant information and prepares the next steps',
+    title: 'You make a request',
+    body: 'Tell CROS what you need.',
   },
   {
-    title: 'Review and approve',
-    body: 'Review the recommendation and approve the next step',
+    title: 'CROS prepares the work',
+    body: 'CROS reviews the relevant information and prepares a draft, recommendation or task.',
   },
   {
-    title: 'Ready to proceed',
-    body: 'CROS coordinates approved or authorised tasks',
+    title: 'Your team reviews and decides',
+    body: 'Review, adjust or approve the proposed action. CROS carries it out when authorised.',
   },
 ] as const;
 
@@ -67,9 +67,9 @@ const JOBS: {
     icons: [Wrench, ClipboardList],
     lines: [
       '3 vendor quotes compared.',
-      'Recommended option ready for your review.',
-      'Approval email drafted — awaiting your approval.',
-      'Status: Awaiting approval. Tenant booking not yet confirmed.',
+      'Recommended option highlighted.',
+      'Approval email draft prepared.',
+      'Status: Awaiting agency approval.',
     ],
   },
   {
@@ -80,17 +80,17 @@ const JOBS: {
       'Rent review workflow prepared for 15 properties.',
       'Regional market comparables analysed.',
       'Proposal drafted and ready for approval.',
-      'Market data analysed. Recommendations prepared for review.',
+      'Market comparisons prepared for review.',
     ],
   },
   {
-    tag: '[INQUIRIES TRIAGED]',
+    tag: '[RESPONSE DRAFTED]',
     title: '12 tenant\ninquiries',
     icons: [Mail, Phone],
     lines: [
       'Sorted by type.',
-      'Replies drafted and ready for review.',
-      'Viewing times identified — ready to confirm.',
+      'Responses drafted for team review.',
+      'Viewing times prepared for confirmation.',
       'Key dates prepared for your calendar.',
     ],
   },
@@ -246,12 +246,12 @@ export function MeetCrosSections() {
             </h2>
             <p className="mt-5 text-[17px] leading-[1.55] text-[#3d4654] sm:text-[18px]">
               <span className="block font-semibold text-[#172033]">
-                More than assistance. Work, ready to move.
+                AI-powered execution. Human-controlled decisions.
               </span>
               <span className="mt-2 block">
-                CROS takes care of the admin around property management: gathering information,
-                preparing recommendations and drafts, and coordinating authorised tasks. Your team
-                stays in control of approvals and decisions that need human judgement.
+                CROS helps your team manage property records, leasing, inspections and maintenance
+                from one connected workspace. Ask CROS to prepare the work. Your team stays in
+                control.
               </span>
             </p>
           </div>

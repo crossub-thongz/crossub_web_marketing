@@ -44,7 +44,10 @@ export const REGION_COOKIE = 'crossub_region';
 export const IP_COUNTRY_COOKIE = 'crossub_ip_country';
 export const REGION_HEADER = 'x-crossub-region';
 
-const PUBLIC_PATHS = new Set(['/', '/cros-ai', '/about', '/help', '/privacy', '/terms', '/book-a-demo']);
+/** Public address for the CROS AI page. The route folder stays `cros-ai`. */
+export const CROS_AI_PATH = '/Cros-AI';
+
+const PUBLIC_PATHS = new Set(['/', CROS_AI_PATH, '/about', '/help', '/privacy', '/terms', '/book-a-demo']);
 
 export function enabledRegions() {
   return (Object.values(REGIONS) as (typeof REGIONS)[RegionCode][]).filter((region) => region.enabled);
@@ -72,6 +75,14 @@ export function stripRegion(pathname: string): string {
   return stripped === '' ? '/' : stripped;
 }
 
+/** Old and differently cased CROS AI addresses all map to `/Cros-AI`. */
+export function canonicalPublicPath(pathname: string): string {
+  const path = stripRegion(pathname);
+  const lower = path.toLowerCase();
+  if (lower === '/software' || lower === '/cros-ai') return CROS_AI_PATH;
+  return path;
+}
+
 export function offersServices(region: RegionCode): boolean {
   const config = REGIONS[region];
   return config.inspectionService || config.fullManagement;
@@ -80,7 +91,7 @@ export function offersServices(region: RegionCode): boolean {
 export function isPathAllowed(region: RegionCode, pathname: string): boolean {
   const config = REGIONS[region];
   if (!config?.enabled) return false;
-  const path = stripRegion(pathname);
+  const path = canonicalPublicPath(pathname);
   if (PUBLIC_PATHS.has(path)) return true;
   if (path === '/inspections') return config.inspectionService;
   if (path === '/full-service') return config.fullManagement;
@@ -100,7 +111,7 @@ export function withRegion(region: RegionCode, href: string): string {
 }
 
 export function switchRegionHref(pathname: string, next: RegionCode): string {
-  const rest = stripRegion(pathname);
+  const rest = canonicalPublicPath(pathname);
   if (!isPathAllowed(next, rest)) return `/${next}`;
   return withRegion(next, rest);
 }

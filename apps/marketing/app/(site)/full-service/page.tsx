@@ -1,8 +1,10 @@
 import type { Metadata } from 'next';
+import { headers } from 'next/headers';
 import { ArrowUpRight, Check, Home, Phone, Sparkles, Wrench } from 'lucide-react';
 import type { ReactNode } from 'react';
 
 import { ContactStrip, DualActions } from '@/components/site/page-frame';
+import { regionFromHeader, withRegion } from '@/lib/regions';
 import { company, isExternalHref, siteLinks } from '@/lib/site-links';
 
 export const metadata: Metadata = {
@@ -105,7 +107,8 @@ function IconTile({ children }: { children: ReactNode }) {
   );
 }
 
-export default function FullServicePage() {
+export default async function FullServicePage() {
+  const region = regionFromHeader(await headers());
   return (
     <main>
       <section className="mx-auto w-full max-w-[1480px] px-6 pt-6 pb-16 md:px-8 md:pt-10 md:pb-24">
@@ -213,7 +216,7 @@ export default function FullServicePage() {
             <img src="/brand/cros.png" alt="" className="mr-2 inline-block size-8 align-middle object-contain" />
             <strong>Connected by CROS</strong> — one platform for tasks, communication and
             visibility.{' '}
-            <a className="font-semibold underline" href={siteLinks.software}>
+            <a className="font-semibold underline" href={withRegion(region, siteLinks.software)}>
               Meet CROS
             </a>
           </p>
