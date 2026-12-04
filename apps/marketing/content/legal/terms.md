@@ -1,102 +1,137 @@
 # Crossub Terms of Use
 
-**Effective date:** 1 November 2026  
-**Operator:** CROSSUB Property Management Pty Ltd (ABN 85 646 628 024) (trading as **Crossub**) ("Crossub", "we", "us", "our")
+**Draft for review — this preview is not the operative terms.**  
+**Draft updated:** 4 December 2026  
+**Operator:** CROSSUB Property Management Pty Ltd (ABN 85 646 628 024), trading as Crossub (**Crossub**, **we**, **us** or **our**)
 
-These Terms of Use ("Terms") are issued by **CROSSUB Property Management Pty Ltd (ABN 85 646 628 024)**, trading as **Crossub** ("Crossub", "we", "us", "our"). They govern access to Crossub's website, web portals, mobile applications, Cros AI and other software functions (together, the **Platform**). They also describe how optional paid services interact with the Platform. By creating an account or accessing the Platform, you agree to these Terms. If you act for an agency or another organisation, you warrant that you are authorised to agree on its behalf.
+These Terms of Use (**Terms**) apply when you use the Crossub website, property management software, Tenant Portal, owner and agency portals, mobile applications, Cros AI and related software features (together, the **Platform**). They explain the general rules for using Crossub and how optional services and third-party integrations fit into the Platform.
 
-## 1. Our services and geographic availability
+By creating an account or using the Platform, you agree to these Terms. If you use the Platform for an agency or organisation, you confirm that you are authorised to accept these Terms on its behalf. If you use the Tenant Portal or owner portal as an individual, these Terms govern your use of the Platform; they do not replace your tenancy agreement, property management agreement or other agreement with your landlord, agent or service provider.
 
-**Self-Manage Software:** Crossub offers a property management software tier described as free, subject to these Terms, published feature availability and any clearly identified separate charges. A free software account does **not** automatically enrol the customer in Crossub's paid operational services.
+## 1. Crossub software and services
 
-**Cros AI:** The Platform includes AI-assisted features designed to help users navigate and operate property management workflows. Feature limits, permissions and availability may change.
+**Self-Manage software:** Crossub currently makes its Self-Manage property management software available to eligible agencies in Australia and New Zealand, subject to feature availability. The software is free to use unless a specific separate charge is clearly identified before you incur it. This is not a promise that every feature or service will always be free or available.
 
-**Inspection Only:** Optional inspection services can be ordered when offered in the customer's eligible location and are subject to the applicable order, scope, pricing and service-specific terms.
+**Cros AI:** The Platform includes AI-assisted features that can help users find information, prepare summaries and drafts, classify tasks and progress authorised workflows. Access and functionality may depend on user permissions and feature availability.
 
-**Full Service:** Optional property management support is available only following a separate acceptance or service agreement that describes the responsibilities, authority, scope and fees.
+**Inspection Only and Full Service:** These are optional, separately accepted operational services currently available only in eligible locations in New South Wales, Australia, unless Crossub expressly confirms otherwise. Each engagement is subject to the accepted service scope, fees and any service-specific agreement. A free software account does not automatically appoint Crossub as a property manager or enrol you in a paid service.
 
-**Software:** The free Self-Manage software is available to eligible agencies in Australia and New Zealand, subject to applicable feature availability and these Terms.
+**Geographic availability:** Software availability and on-site service availability are different. Ask Crossub to confirm the property suburb before relying on an on-site service being available.
 
-**On-site services:** Inspection Only and Full Service are currently available only in eligible locations in New South Wales, Australia. Please provide the property suburb so we can confirm service availability. Each paid service requires separate acceptance and is subject to its applicable scope, pricing and service agreement. We may restrict features or onboarding based on location, legal eligibility and availability.
+## 2. Accounts and acceptable use
 
-## 2. Accounts and permitted use
+You must provide accurate account information, keep your credentials secure, use appropriate access permissions and promptly report suspected unauthorised access. Agencies are responsible for the users they authorise, subject to applicable law and any separate agreement.
 
-You must provide accurate registration information, maintain the security of login credentials, use appropriate access permissions and notify us promptly of suspected misuse. Agencies are responsible for authorised users they invite and their activity, subject to applicable law. You must not access records without authority, attempt to bypass security, misuse the service, upload unlawful material, send spam or use the Platform to infringe another person's rights.
+You must only access information you are authorised to see. You must not bypass security, interfere with the Platform, upload unlawful material, send spam, infringe another person's rights or use Crossub to facilitate unlawful conduct. If you upload information about another person, you must have authority and a lawful basis to do so and provide any required privacy notice or obtain any required consent.
 
-You must ensure that you have lawful grounds to collect and upload personal information about owners, tenants, applicants, contractors and other people. You remain responsible for the accuracy of uploaded records and for relevant notices and consents under applicable law.
+## 3. Tenant Portal, owner portal and tenancy relationship
 
-## 3. Roles and responsibilities
+The Tenant Portal and owner portal provide access to information and workflows made available by the relevant agency. Crossub supplies the software; using a portal does not, by itself, make Crossub your landlord, real estate agent, legal adviser, utility provider or party to your tenancy agreement.
 
-**Self-Manage customers** retain responsibility for managing their own properties, communications, tenancy and trust accounting processes, statutory deadlines, regulatory obligations and professional decisions. Crossub provides software tools, not an automatic appointment as property manager, licensed agent, trust account operator or legal adviser. The customer must assess whether they are authorised to perform particular activities and must maintain required licences, trust accounts and records.
+The agency or other relevant contracting party remains responsible for the accuracy of records it provides, its instructions and approvals, and its legal obligations. If information shown in a portal appears incorrect, contact the relevant agency. Crossub may help route a support request but does not decide tenancy rights or disputes merely by displaying information.
 
-If a customer separately engages **Inspection Only** or **Full Service**, the parties' specific obligations and authorisations are governed by the accepted service order or agreement. Crossub's Malaysia-based operations team may assist with those services under the Privacy Policy and relevant service arrangements; it does not routinely manage Self-Manage accounts.
+## 4. Optional SuperMover referral
 
-The agency or relevant contracting customer remains responsible for its instructions, approvals and legal duties except to the extent expressly assumed by Crossub under a separate written agreement and applicable law.
+The Platform may offer tenants the option to request contact from **Super Mover Utilities Pty Ltd (ABN 58 679 217 086)** about utility connections or related moving services. SuperMover is a third party and is not Crossub.
 
-## 4. Cros AI — important limitations
+Crossub will send the referral information to Super Mover only after the tenant actively selects a separate opt-in for that referral. The opt-in notice must identify the information to be sent, the purpose and recipient before the tenant confirms. The tenant may decline; opting in is not required to create a Crossub account or use the Tenant Portal. Crossub's general Terms do not give Crossub permission to send tenant information to Super Mover without that separate choice.
 
-Cros AI uses third-party AI technology, including technology provided by OpenAI and Anthropic. AI outputs may be incorrect, out of date, incomplete or generated without full context. Users must review important outputs and any proposed actions before relying on them, according to the feature's permissions and workflow controls.
+If the tenant opts in, Crossub sends only the information specified in the notice for the requested referral. Super Mover may contact the tenant and handle the information under its own privacy policy and terms. The tenant should review [Super Mover's Privacy Policy](https://supermover.com.au/privacy-policy/) and [Terms and Conditions](https://supermover.com.au/terms-conditions/). Any contract for utilities or other services is between the tenant and the relevant provider. Crossub does not set a provider's prices, guarantee connection dates or supply those utility services. The tenant is free to choose a provider, subject to any applicable law and the terms of the provider they select.
 
-Cros AI is not a substitute for qualified legal, tax, accounting, property management, building safety or other professional advice. The Platform may support human-reviewed or authorised automated workflows; the customer is responsible for configuring permissions and determining whether a proposed action is appropriate. We will not knowingly describe an AI recommendation as a legally binding decision by itself.
+## 5. Roles and responsibilities for property management
 
-Information supplied to AI features is processed as described in our Privacy Policy. Users should not enter unnecessary sensitive information into free-text prompts.
+Self-Manage customers remain responsible for their property management operations, communications, tenancy and trust accounting processes, statutory deadlines, regulatory obligations and professional decisions. Crossub provides software tools; a customer is not automatically appointing Crossub as its agent, licensed property manager, trust account operator or legal adviser by using those tools.
 
-## 5. Fees and optional purchases
+When a customer separately engages Inspection Only or Full Service, the accepted service agreement defines the responsibilities, authority, scope and fees for that engagement. Crossub's authorised service personnel may perform the agreed work. The agency or contracting customer remains responsible for its instructions and legal duties except to the extent Crossub expressly accepts responsibility under a separate written agreement and applicable law.
 
-The advertised Self-Manage software tier is free unless a particular feature or third-party charge is clearly identified before purchase. Optional inspections, Full Service and other arranged services may incur fees shown in an accepted quote, price schedule, order or separate agreement. Charges are not incurred merely because Crossub displays an optional service recommendation; the customer must authorise a paid order or otherwise agree to the applicable charge.
+## 6. Cros AI and professional review
 
-Where card payments are enabled, an authorised payment provider may process the transaction. Taxes, refunds, cancellations, failed payments and service rescheduling will be governed by applicable law and the specific accepted service terms disclosed before purchase. These Terms do not by themselves authorise Crossub to charge an unspecified recurring fee.
+Cros AI uses third-party AI technology, including technology from OpenAI and Anthropic. AI-generated output may be inaccurate, incomplete, out of date or missing important context. Review outputs and proposed actions before relying on them, particularly where a tenancy, legal, financial, safety or other important outcome is involved.
 
-## 6. Data, ownership and privacy
+Cros AI is not legal, tax, accounting, property management, building safety or other professional advice. It may prepare work and support actions authorised under your account settings. You are responsible for configuring permissions and deciding whether to approve a proposed action. AI output alone is not a binding legal or tenancy decision.
 
-Customers retain any rights they have in data and content they lawfully submit. They grant Crossub a limited licence to host, process, display, transmit and otherwise use that content as necessary to provide the selected Platform functions and authorised services, protect the service and comply with the law. This does not transfer ownership of customer records to Crossub.
+Information supplied to AI features is handled as explained in the [Privacy Policy](https://www.crossub.com/AU/privacy). Do not enter sensitive information into a prompt unless it is needed and you are authorised to provide it.
 
-Each customer must ensure it can lawfully grant these permissions and disclose personal information through the Platform. Our **Privacy Policy** explains our collection, use, Australian AWS hosting, AI processing, authorised Malaysia-based access for paid services and relevant overseas processing arrangements.
+## 7. Fees and third-party charges
 
-Subject to applicable retention, security and legal obligations, we will provide available data export functionality and process reasonable account closure and data requests in accordance with our Privacy Policy. Where a customer closes their account, access to the Platform may be disabled. Information that is no longer required will be deleted or de-identified, except where continued retention is required or permitted by law, including accounting, financial, transaction and audit records. Customers may ask about available export options by contacting **info@crossub.com.au**.
+The Self-Manage software tier is free to use unless a particular feature or third-party charge is clearly disclosed before purchase. Optional inspections, Full Service and other arranged services may carry fees set out in an accepted quote, price schedule, order or separate agreement. You will not incur a paid service charge merely because an optional service is displayed or recommended; you must authorise the relevant paid order or otherwise agree to its applicable terms.
 
-## 7. Trust accounting and compliance functions
+Where online payments are enabled, a payment provider may process the transaction. Taxes, refunds, cancellations, failed payments and rescheduling are governed by applicable law and the specific service terms provided before purchase. These Terms do not authorise an unspecified recurring charge.
 
-Any ledger, receipt, folio, owner statement, reconciliation, reporting or trust accounting features are tools intended to support the customer's workflows. Unless specifically appointed and legally authorised under a separate agreement, Crossub does not take custody of, hold or operate the customer's trust money or trust bank account merely because the customer uses those tools. The customer remains responsible for reconciliations, correct opening balances, transaction approval, regulatory records, audit compliance and use of the functions in its jurisdiction.
+## 8. Your data and Crossub's licence
 
-Software calculations, compliance reminders and generated documents require appropriate verification. No feature guarantees satisfaction of all legal requirements in every Australian state, territory or New Zealand.
+You or the relevant agency retain whatever rights you have in data and content you submit to Crossub. You grant Crossub a limited right to host, store, process, display and transmit that information as needed to provide the Platform functions and services you select, maintain security and comply with law. This does not transfer ownership of your records to Crossub.
 
-## 8. Platform availability and changes
+You must have the rights and authority needed to submit the content and permit those uses. Our [Privacy Policy](https://www.crossub.com/AU/privacy) explains how Crossub handles personal information, including hosting, AI processing, authorised overseas access and optional SuperMover referrals.
 
-We aim to maintain a reliable and secure Platform, but scheduled maintenance, changes, third-party failures, interruptions and security incidents may affect availability. We may update or discontinue individual features, subject to applicable law and any specific contractual commitments. Where practical, we will give reasonable notice of material changes that adversely affect customers. We will not remove accrued statutory rights.
+Available export, account closure and retention options depend on the account and applicable legal record-keeping obligations. Contact Crossub to ask about available export options. Closing an account may disable access before retained records are deleted.
 
-## 9. Intellectual property
+## 9. Accounting and compliance tools
 
-Crossub and its licensors retain their rights in the Platform, designs, software, documentation, trademarks and related materials. We grant users a limited, revocable, non-exclusive right to access and use the Platform in accordance with these Terms. Users must not copy, resell, reverse engineer or exploit the Platform except as allowed by law or express written permission.
+Ledgers, receipts, folios, owner statements, reconciliations, reports, reminders and generated documents are tools to support the customer's workflows. Unless Crossub is separately appointed and legally authorised, use of these features does not mean Crossub holds or operates the customer's trust money or trust bank account.
 
-## 10. Suspension and termination
+Customers remain responsible for reconciliations, opening balances, transaction approvals, audit records and compliance in their jurisdiction. Calculations, reminders and generated documents must be checked. No feature guarantees compliance with every law or regulatory requirement in Australia or New Zealand.
 
-We may suspend access where reasonably necessary to address security risks, unlawful activity, serious misuse or material contractual breaches, taking into account the circumstances and applicable law. Where reasonably practicable, we will provide notice and an opportunity to resolve the issue. Users may request account closure, subject to any separate paid service commitments, legal retention rules and applicable export arrangements.
+## 10. Availability and changes
 
-Termination does not automatically erase statutory records or waive fees properly incurred under a separately accepted service agreement. Any continuing provisions apply only to the extent reasonably necessary and lawful.
+We work to keep the Platform available and secure, but maintenance, updates, third-party failures, interruptions or security incidents may affect availability. We may change or discontinue features subject to applicable law and any specific contractual commitments. Where practical, we will give reasonable notice of a material change that adversely affects customers. Nothing in this section removes an accrued statutory right.
 
-## 11. Consumer guarantees and liability
+## 11. Intellectual property
 
-Nothing in these Terms excludes, restricts or modifies rights or remedies that cannot lawfully be excluded, including any applicable rights under the Australian Consumer Law, New Zealand consumer law or unfair contract terms legislation.
+Crossub and its licensors retain their rights in the Platform, software, design, documentation, trade marks and related materials. We grant you a limited, non-exclusive and non-transferable right to use the Platform in accordance with these Terms. You must not copy, resell, reverse engineer or exploit the Platform except where permitted by law or with our written permission.
 
-To the extent permitted by law, Crossub is not responsible for losses caused by unlawful or unauthorised use of the Platform, incorrect customer-supplied information, or decisions made without appropriate review of AI-generated material. Any additional limitation of liability for paid services should be set out fairly and transparently in a separately reviewed commercial agreement and remains subject to applicable statutory rights. These Terms do not impose a blanket exclusion of all liability.
+## 12. Suspension and account closure
 
-## 12. Third-party providers
+We may restrict or suspend access where reasonably necessary to address a security risk, unlawful activity, serious misuse or material breach, taking the circumstances and applicable law into account. Where reasonably practicable, we will explain the issue and give an opportunity to resolve it.
 
-The Platform may integrate hosting, AI, payment, communication and other third-party services. Availability and use of an integration may be subject to the relevant provider's terms and our Privacy Policy. Crossub remains responsible for its own obligations under applicable law and agreed contracts.
+You may request account closure, subject to separate service commitments, applicable retention obligations and available data-export arrangements. Closing an account does not erase records that Crossub or the agency must retain by law, and does not cancel fees properly incurred under an accepted service agreement.
 
-## 13. Governing law and disputes
+## 13. Consumer rights and liability
 
-These Terms are governed by the laws of **New South Wales, Australia**, subject to any mandatory laws and protections applicable to users in other locations, including New Zealand. Before commencing proceedings, parties should attempt in good faith to resolve a dispute by contacting **info@crossub.com.au**, without restricting any right to seek urgent relief or approach an appropriate regulator or tribunal.
+Nothing in these Terms excludes, restricts or modifies any right or remedy that cannot lawfully be excluded, including applicable rights under the Australian Consumer Law, New Zealand consumer law or unfair contract terms laws.
 
-## 14. Changes to these Terms
+To the extent permitted by law, Crossub is not responsible for loss caused by unauthorised use of an account, inaccurate information supplied by a customer, or a decision made without appropriate review of AI-generated content. This does not exclude liability that cannot lawfully be excluded. Any additional limits for a paid service must be set out fairly and transparently in the separate service agreement.
 
-We may update these Terms from time to time. We will display the current version with its effective date and provide appropriate notice of material changes. Where required, we will seek acceptance of updated Terms. Continued use alone will not override any mandatory legal requirement for notice, consent or fairness.
+## 14. Third-party services
 
-## 15. Contact
+The Platform may connect with third-party hosting, AI, payment, communications, utility or other services. Third-party services may have their own terms, privacy policies, availability and fees. Crossub remains responsible for its own obligations under applicable law and any agreement with you. A third-party integration does not make Crossub the supplier of that third party's service.
+
+## 15. Disputes and governing law
+
+These Terms are governed by the laws of New South Wales, Australia, subject to mandatory laws and protections that apply to you in another location, including New Zealand. If you have a concern, contact **info@crossub.com.au** first so we can try to resolve it. This does not prevent you from seeking urgent relief or contacting a regulator or tribunal.
+
+## 16. Changes and contact
+
+We may update these Terms as the Platform or services change. The current version and effective date will be shown on our website. We will give appropriate notice of material changes and seek acceptance where required by law. Continued use does not override any legal requirement for notice, consent or fairness.
 
 **CROSSUB Property Management Pty Ltd**  
 ABN 85 646 628 024  
 Suite 104, 66 Berry Street, North Sydney NSW, Australia  
-Email: **info@crossub.com.au**  
-Website: **https://www.crossub.com.au**
+Email: [info@crossub.com.au](mailto:info@crossub.com.au)  
+Website: [www.crossub.com](https://www.crossub.com/)
+
+## Questions people often ask
+
+### Is the Crossub Tenant Portal free to use?
+
+Crossub's Self-Manage software is currently free to use for eligible agencies, subject to feature availability and any clearly disclosed separate charge. Optional services such as Inspection Only and Full Service have separate fees and terms.
+
+### Does using Crossub make Crossub my property manager or landlord?
+
+No. Using the software or Tenant Portal alone does not appoint Crossub as your landlord, real estate agent or property manager. Your tenancy and property management arrangements remain governed by the agreements with the relevant parties.
+
+### Do I have to use Super Mover to connect utilities?
+
+No. The SuperMover referral is optional. Crossub sends your information to Super Mover only if you actively opt in, and you remain free to choose a utility provider subject to applicable law and provider terms.
+
+### Does Crossub guarantee utility prices or connection dates?
+
+No. Super Mover and the relevant utility providers handle the services they offer under their own terms. Crossub does not set provider prices or guarantee a connection date.
+
+### Where are Crossub's paid on-site services available?
+
+Inspection Only and Full Service are currently available only in eligible locations in New South Wales, Australia. Contact Crossub with the property suburb to confirm availability.
+
+---
+
+**Before approval for the live website:** confirm service scope, pricing disclosures, free-tier limits, SuperMover opt-in and payload, payment and third-party providers, data export and account-closure practices, and have Australian/New Zealand counsel review the final copy. SuperMover referral terms must also be consistent with the live opt-in screen.

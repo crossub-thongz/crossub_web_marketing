@@ -32,8 +32,8 @@ const DOCUMENTS: Record<
     intro:
       'Your information matters. Learn how CROSSUB protects your data across our software and services.',
     callout:
-      'Our primary platform is hosted on AWS in Australia. Our AI features and optional services may involve additional authorised processing, as explained below.',
-    status: 'Last updated: 1 November 2026',
+      'Our primary platform uses AWS infrastructure in Australia. AI processing, authorised support and optional referrals are explained in this policy.',
+    status: 'Last updated: 4 December 2026',
   },
   terms: {
     file: 'terms.md',
@@ -44,7 +44,7 @@ const DOCUMENTS: Record<
       'Simple, clear rules for using our free property management software, Cros AI, and optional services.',
     callout:
       'CROSSUB software is free to use. Inspection Only and Full Service are optional, separately authorised services with their own applicable fees and terms.',
-    status: 'Last updated: 1 November 2026',
+    status: 'Last updated: 4 December 2026',
   },
 };
 
@@ -119,7 +119,18 @@ export function renderLegalMarkdown(source: string): { html: string; toc: LegalS
       html += `<h3 id="${id}">${inline(line.slice(3))}</h3>`;
       continue;
     }
-    if (/^\*\*Draft for legal/.test(line) || /^\*\*Effective date/.test(line) || /^\*\*Operator/.test(line)) {
+    if (/^### /.test(line)) {
+      flush();
+      closeList();
+      html += `<p><strong>${inline(line.slice(4))}</strong></p>`;
+      continue;
+    }
+    if (
+      /^\*\*Draft for /.test(line) ||
+      /^\*\*Draft updated:/.test(line) ||
+      /^\*\*Effective date/.test(line) ||
+      /^\*\*Before approval/.test(line)
+    ) {
       continue;
     }
     if (/^[-*] /.test(line) || /^\d+\. /.test(line)) {

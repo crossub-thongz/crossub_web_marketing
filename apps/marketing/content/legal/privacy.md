@@ -1,128 +1,145 @@
 # Crossub Privacy Policy
 
-**Effective date:** 1 November 2026  
-**Operator:** CROSSUB Property Management Pty Ltd (ABN 85 646 628 024) (trading as **Crossub**) ("Crossub", "we", "us", "our")
+**Draft for review — this preview is not the operative policy.**  
+**Draft updated:** 4 December 2026  
+**Privacy contact:** Crossub, CROSSUB Property Management Pty Ltd (ABN 85 646 628 024)
 
-**CROSSUB Property Management Pty Ltd (ABN 85 646 628 024)**, trading as **Crossub** ("Crossub", "we", "us", "our"), provides property management software, including the Cros AI assistant, and optional property management support services. This Privacy Policy explains how we collect, use, store, disclose and protect personal information through our website, portals, applications and services (together, the **Platform**). It applies to property professionals, property owners, tenants, applicants, contractors, inspectors, visitors and other people whose information is handled through Crossub.
+This Privacy Policy explains how Crossub collects, uses, stores and shares personal information through the Crossub website, property management software, Tenant Portal, owner and agency portals, mobile applications, Cros AI and optional services (together, the **Platform**). It applies to tenants, rental applicants, owners, agency users, contractors, inspectors and other people whose information is handled through the Platform.
 
-We aim to comply with applicable privacy laws, including the Privacy Act 1988 (Cth) and the Australian Privacy Principles and, where applicable, the New Zealand Privacy Act 2020. Where an agency uses Crossub to manage information about other people, that agency remains responsible for its own privacy obligations and instructions to Crossub, subject to any applicable agreement and law.
+Crossub Property Management Pty Ltd (ABN 85 646 628 024), trading as Crossub (**Crossub**, **we**, **us** or **our**), operates the Platform. We aim to handle personal information in accordance with the **Privacy Act 1988 (Cth)**, the **Australian Privacy Principles**, and, where applicable, the **New Zealand Privacy Act 2020**.
 
-**Service availability.** The free Self-Manage software is available to eligible agencies in Australia and New Zealand. Paid Inspection Only and Full Service are currently available only in eligible locations in New South Wales, Australia. Please provide the property suburb to confirm availability of on-site services.
+## At a glance
+
+- Crossub handles information to provide the software and services selected by the agency or user, keep accounts secure and support property management workflows.
+- The core application is hosted on Amazon Web Services (AWS) infrastructure in Australia. Some technology processing and authorised support access may occur overseas, including in Malaysia and the United States.
+- **A tenant's information is not sent to Super Mover just because the person has a tenancy or a Crossub account.** A referral is sent only if the tenant actively chooses the optional SuperMover service through a separate, clearly explained opt-in.
+- The full policy below explains access, correction, complaints, retention and contact options.
 
 ## 1. Information we collect
 
-Depending on how the Platform is used, information may include:
+Depending on the Platform features used, information may include:
 
-- Identity and contact information, such as names, addresses, email addresses, telephone numbers, employer or agency details and account identifiers.
-- Property and tenancy records, including property addresses, ownership and occupancy details, rental applications, lease information, inspections, photographs, maintenance requests, communication records and supporting documents.
-- Payment and accounting information, including rent, invoices, folio records, transaction references and bank account details when supplied for permitted property management or accounting purposes. Payments may be processed by specialist payment providers; we do not claim to store complete payment card details.
-- Information included in emails, uploads, forms, messages, support requests and interactions with Cros AI.
-- Technical and usage information such as IP address, device and browser details, login activity, audit logs, cookies and feature usage.
-- Other information lawfully provided by a customer or their authorised users for property management purposes, which may occasionally include sensitive personal information. Users should only upload information necessary and lawful for the relevant purpose.
+- **Identity and contact details:** name, email address, phone number, address, account identifiers and agency details.
+- **Property and tenancy information:** property address, ownership and occupancy details, tenancy and lease dates, rent and ledger records, applications, inspection reports and photographs, maintenance requests, messages and documents.
+- **Payment and accounting information:** invoices, receipts, transaction references, folio records and bank details supplied for an authorised property management or accounting purpose. Payment card data may be handled by a specialist payment provider; Crossub does not claim to store full card details.
+- **Platform and communication information:** forms, uploads, support requests, emails, messages, user instructions and information submitted to Cros AI.
+- **Technical and usage information:** IP address, browser and device details, log-in activity, security and audit logs, cookie settings and feature usage.
+- **Information provided by authorised users or third parties** for property management purposes. This may occasionally include sensitive information. Users should only provide sensitive information where it is necessary, lawful and relevant.
+- **Optional SuperMover referral information:** only the information identified in the opt-in notice and selected for referral, which may include a tenant's name, contact details, rental property address and expected move-in date.
 
-We may receive information directly from individuals, from an agency or property manager using the Platform, from authorised third parties, and through automated technical processes.
+We collect information directly from the person, from an agency or property manager using Crossub, from authorised service providers or integrations, and through ordinary technical operation of the Platform. If an agency gives us information about you, the agency should provide any notice required by law. We may direct requests about an agency's records to that agency where it decides how those records are used.
 
-## 2. Why we use information
+## 2. Why we use personal information
 
 We use personal information where reasonably necessary to:
 
-1. Provide accounts, access controls, software functions, records, reporting and customer support.
-2. Support leasing, property inspections, maintenance, rent review, communication and accounting workflows as selected by the customer.
-3. Operate Cros AI to understand requests, prepare summaries and draft responses, classify tasks and suggest or perform authorised actions, subject to relevant controls.
-4. Arrange and deliver optional Inspection Only, Full Service or other specifically requested services.
-5. Process authorised payments and maintain relevant accounting and audit records.
-6. Maintain security, investigate suspected misuse, troubleshoot defects and improve platform reliability.
-7. Comply with legal obligations and respond to lawful requests.
-8. Communicate service notices and, where permitted by law and applicable preferences, information about optional Crossub services.
+1. create and manage accounts, authenticate users, apply access permissions and provide software features;
+2. support leasing, tenancy, inspection, maintenance, communication, rent, accounting and reporting workflows selected by the agency;
+3. operate Cros AI to answer user requests, find relevant records, prepare summaries or drafts, classify tasks and support actions permitted by the user's settings;
+4. arrange a service a customer or tenant has specifically requested, including an optional SuperMover referral after the tenant opts in;
+5. process authorised payments and keep required financial, operational and audit records;
+6. maintain platform security, investigate misuse, resolve technical issues and improve reliability;
+7. respond to enquiries, complaints, legal obligations and lawful requests; and
+8. send service notices and, where permitted and subject to preferences, information about Crossub services.
 
-## 3. Your selected service determines human access
+We do not use the SuperMover opt-in as consent to unrelated marketing by Crossub.
 
-**Self-Manage software:** Customers manage their own property operations. Crossub's Malaysia-based administration team does **not** routinely access or perform property management work on Self-Manage customer records. Limited authorised access by Crossub personnel or service providers may nevertheless be necessary for technical support requested by the customer, security, incident response or legal compliance, subject to access controls and applicable law.
+## 3. Tenant Portal and optional SuperMover referrals
 
-**Inspection Only:** When a customer orders an inspection service, authorised Crossub personnel, including our Malaysia-based administration team where required, may access information reasonably necessary to schedule, coordinate, perform, review and communicate about that inspection.
+The Tenant Portal can be used to view tenancy information, receive communications and complete available tenancy tasks. An agency may enter or provide tenancy information so it can manage the relevant property. Crossub uses that information to operate the Platform and follow the agency's authorised instructions, subject to our own legal obligations.
 
-**Full Service:** When a customer engages Full Service, authorised Crossub personnel, including our Malaysia-based administration team where required, may access information reasonably necessary to perform the agreed property management support activities.
+If an optional SuperMover utility or moving-service referral is shown, the tenant can decide whether to use it. **Crossub does not send a tenant's details to Super Mover merely because the tenant applies for, starts or holds a tenancy, or creates a Crossub account.** We send the referral only after the tenant takes a separate affirmative opt-in action. The control should be off by default and explain the information to be sent, the purpose, the recipient and the choice to decline before the tenant confirms.
 
-Selecting paid services does not provide unlimited access to unrelated customer information. We aim to apply role-based permissions and access limited to operational needs.
+If the tenant opts in, Crossub transmits only the fields shown in that notice and needed to make the requested referral. The recipient is **Super Mover Utilities Pty Ltd (ABN 58 679 217 086)**, which may contact the tenant about the requested connection or moving services and handle the information under its own privacy policy and terms. Read [Super Mover's Privacy Policy](https://supermover.com.au/privacy-policy/) and [Terms and Conditions](https://supermover.com.au/terms-conditions/). Super Mover may share information with relevant utilities or other providers as described in its own notices and policy.
 
-## 4. Australian hosting and overseas processing
+Declining the optional referral means Crossub will not send that referral to Super Mover. The option is not a condition of creating a Crossub account or using the Tenant Portal. It does not make a tenant agree to use a particular utility retailer or service provider. The tenant can contact Crossub or the agency if they want to ask about a referral already sent; requests about information held by Super Mover should also be directed to Super Mover.
 
-Our primary platform infrastructure is hosted using **Amazon Web Services (AWS) in Australia**.
+**The opt-in shown in the Tenant Portal is a separate collection and disclosure notice. This general Policy does not replace that notice.**
 
-We may engage third-party technology providers and contractors, including providers of artificial intelligence, cloud infrastructure, communications, payment processing and other services, to support the operation and improvement of our Platform.
+## 4. When we share information
 
-Personal information may be disclosed to overseas service providers and authorised contractors where necessary to deliver our Services.
+We may share relevant personal information with:
 
-For customers using our optional **Inspection Only** or **Full Service** offerings, authorised operational personnel located in **Malaysia** may access information reasonably required to perform the agreed services.
+- the agency using Crossub and the agency's authorised users;
+- owners, tenants, applicants, inspectors, tradespeople, contractors and other participants where needed for an authorised property task;
+- our contracted cloud hosting, AI, communications, payment, security and support providers;
+- Crossub personnel in Australia and, for selected paid services, authorised operations personnel in Malaysia;
+- Super Mover, only for a referral the tenant has actively requested as described in section 3;
+- regulators, courts, law enforcement or other recipients where required or permitted by law; and
+- a person or organisation involved in a business transfer, where permitted by law and subject to appropriate protections.
 
-Our Malaysia-based operational team does **not** routinely access customer records solely because a customer uses our free software.
-
-Overseas recipients may be located in the **United States** and **Malaysia**. These are the locations used for technology processing and optional operational support. This is not a statement that every backup, subprocess or access event is limited to those countries. We take reasonable steps to protect personal information disclosed overseas in accordance with applicable privacy laws.
+We do not sell personal information as a data-broker business. We do not give an optional service provider unrestricted access to an agency's account merely because the agency uses Crossub.
 
 ## 5. Cros AI and automated assistance
 
-Crossub provides artificial intelligence features through Cros AI, which may process relevant property records, communications and user instructions to deliver automated assistance, generate recommendations and support property management workflows.
+Cros AI may process a user's prompt and relevant records made available for that request. Crossub uses third-party AI technology providers, including OpenAI and Anthropic. The information needed to fulfil a request may be processed by those providers and their infrastructure, which may be outside Australia. AI results can be inaccurate, incomplete or missing context and should be reviewed before use, especially where a tenancy, safety, financial or legal outcome is involved.
 
-We may engage third-party AI technology providers to deliver these functions, subject to applicable contractual arrangements and privacy safeguards.
+Cros AI supports work prepared or authorised by users. It is not a substitute for professional advice. Crossub's software may automate routine workflow steps, such as organising information, reminders or task preparation. The information about any computer-program decisions that could significantly affect a person's rights or interests must be completed to match Crossub's actual systems before this Policy is approved.
 
-We may analyse service usage and develop or improve our technology, including AI features, in accordance with applicable privacy laws. Any use of identifiable customer information for AI model training will be subject to appropriate legal authorisation and applicable notice or consent requirements.
+Crossub will not use identifiable tenant, applicant or customer content to train or fine-tune its own AI models unless there is a lawful basis and the use has been clearly explained, with consent or customer authorisation where required. The treatment of information by an AI provider depends on the specific product, configuration and contractual terms used for the request.
 
-AI-generated outputs may require professional review and should not be relied upon as a substitute for independent legal, financial or professional advice.
+## 6. Human access, hosting and overseas processing
 
-## 6. When we share information
+Our primary application hosting and database infrastructure use AWS in an Australian region. This describes the primary hosting location; it is not a promise that every transfer, backup, vendor process or support access occurs only in Australia.
 
-We may share relevant information with:
+Authorised Crossub personnel in Malaysia may access information reasonably required to deliver **Inspection Only** or **Full Service** work. They do not routinely access Self-Manage customer records simply because that customer uses the free software. Limited access may still be needed for customer-requested technical support, security, incident response or legal compliance.
 
-- The agency, its authorised users and people it permits to participate in the property management workflow.
-- Owners, tenants, applicants, inspectors, contractors and other parties as reasonably required for authorised tasks.
-- Our contracted hosting, AI, communications, payment and security service providers, subject to appropriate arrangements.
-- Crossub service personnel in Australia or, for selected paid services, Malaysia, within their authorised duties.
-- Regulators, courts, law enforcement and other recipients where required or permitted by law.
-
-We do not sell personal information as a data-broker business. Disclosure to an optional service provider does not itself mean that person receives access to all records in the customer account.
+We use contracted technology providers, including AI, communications, payment and security providers. Depending on the provider and configuration, personal information may be disclosed to or processed in Australia, Malaysia, the United States and other countries where our contracted providers or their subprocessors operate. We take reasonable steps required by applicable law to protect information handled by overseas recipients. We will keep the country information in this Policy under review as our vendors and configurations change.
 
 ## 7. Security and retention
 
-We use reasonable technical and organisational safeguards appropriate to the information and risks, including access restrictions, authentication and logging where implemented. No internet-based service can guarantee absolute security. Users must protect their credentials, configure appropriate user permissions and promptly report suspected unauthorised access.
+We use reasonable technical and organisational safeguards appropriate to the information and risks. These include access controls and security monitoring where implemented. No online service can guarantee absolute security. Users should protect their sign-in credentials, apply appropriate account permissions and report suspected unauthorised access promptly.
 
-We retain personal information for as long as reasonably necessary to provide our Services, fulfil legitimate business purposes, comply with applicable legal and regulatory obligations, and maintain relevant accounting and audit records.
+We retain personal information for as long as reasonably necessary to provide the Platform and services, meet legal and regulatory obligations, resolve disputes and maintain relevant financial, operational and audit records. When information is no longer required, we take reasonable steps to delete or de-identify it, subject to legal retention requirements and backup cycles. Account closure may disable access before all retained records are deleted.
 
-Where a customer closes their account, access to the Platform may be disabled. Personal information that is no longer required will be securely deleted or de-identified in accordance with our applicable retention procedures, except where continued retention is required or permitted by law.
+If a data breach is likely to trigger a legal notification obligation, Crossub will assess it and notify regulators and affected individuals as required by law.
 
-Certain accounting, financial, transaction and audit records may be retained after account closure to satisfy applicable legal and regulatory requirements.
+## 8. Access, correction and complaints
 
-Customers may request information about available data export options or submit a request for access to, correction of, or deletion of personal information by contacting **info@crossub.com.au**.
+You may ask Crossub for access to, or correction of, personal information we hold about you by emailing **info@crossub.com.au** or writing to the address in section 12. Please mark the request **Privacy Request**. We may need to verify your identity. If the information is held for an agency that controls the record, we may refer or coordinate your request with that agency. Legal exceptions may apply.
 
-Where a data breach triggers applicable notification laws, we will assess and make required notifications to regulators and affected individuals.
-
-## 8. Access, correction and privacy requests
-
-You may contact us to request access to or correction of personal information, or to raise a question or complaint. Please send privacy complaints to **info@crossub.com.au** with enough detail for us to understand the issue. We may need to confirm your identity and, for records controlled by an agency, may direct or coordinate a request with that agency. Legal exceptions may apply. We will acknowledge the complaint, assess it, and respond within a reasonable time. If you are dissatisfied, you may be entitled to contact the **Office of the Australian Information Commissioner (OAIC)** or, for relevant New Zealand matters, the **Office of the Privacy Commissioner**.
+To make a privacy complaint, email **info@crossub.com.au** with **Privacy Complaint** in the subject line and describe what happened and how you would like us to respond. We will acknowledge and investigate the complaint and aim to provide a written response within 30 days. If we need longer, we will explain why and give an expected response date. If you remain dissatisfied, you may be able to complain to the [Office of the Australian Information Commissioner (OAIC)](https://www.oaic.gov.au/) or, for a relevant New Zealand matter, the [Office of the Privacy Commissioner](https://www.privacy.org.nz/).
 
 ## 9. Cookies and communications
 
-Our website and applications may use cookies and similar technologies to support essential functionality, including account authentication, security, regional preferences and user settings.
+Our website and Platform may use essential cookies and similar technologies for account sign-in, security, region settings and user preferences. Other analytics or tracking technologies will be used only as configured and where permitted by applicable law. You can manage some cookies through your browser, although disabling essential cookies may affect sign-in or Platform functions.
 
-Our marketing website uses cookies to remember visitors' selected region and related preferences.
-
-Additional technologies may be used within our authenticated portals and mobile applications where necessary to provide the Services, maintain security and monitor technical performance.
-
-Where we introduce optional analytics or tracking technologies, we will provide relevant information and obtain consent where required by applicable law.
-
-Users may manage certain cookies through their browser settings. Disabling essential cookies may affect the functionality of our Services. Users may receive account, security and service communications that are necessary to operate the Platform. Optional marketing communications will be handled in accordance with applicable laws and preferences.
+We may send account, security and service messages needed to operate the Platform. Optional marketing messages are handled in accordance with applicable laws and communication preferences.
 
 ## 10. New Zealand users
 
-Crossub's free Self-Manage software is available to eligible users in New Zealand, subject to applicable feature availability. Software availability does not mean that Crossub provides local on-site services, licensed property management, trust account services, legal advice or compliance advice in New Zealand. Paid Inspection Only and Full Service are currently available only in eligible locations in New South Wales, Australia, unless Crossub expressly confirms otherwise. New Zealand users should consider their obligations under New Zealand law, including privacy and tenancy requirements.
+Crossub's Self-Manage software may be available to eligible users in New Zealand, subject to feature availability. Software availability does not mean Crossub provides local licensed property management, trust account services, legal advice or compliance advice in New Zealand. Inspection Only and Full Service are currently offered only in eligible locations in New South Wales, Australia, unless Crossub expressly confirms otherwise. New Zealand users should also consider applicable New Zealand privacy and tenancy requirements.
 
 ## 11. Changes to this Policy
 
-We may update this Policy as our services or practices change. The current version and effective date will appear on our website. Where required by law or where a change is material, we will provide additional notice.
+We may update this Policy when our services or information-handling practices change. The current version and its effective date will appear on our website. We will provide additional notice or seek consent where required by law or where a material change requires it.
 
-## 12. Contact us
+## 12. Contact Crossub
 
-**CROSSUB Property Management Pty Ltd**  
+**Privacy Contact — CROSSUB Property Management Pty Ltd**  
 ABN 85 646 628 024  
 Suite 104, 66 Berry Street, North Sydney NSW, Australia  
-Email: **info@crossub.com.au**  
-Website: **https://www.crossub.com.au**
+Email: [info@crossub.com.au](mailto:info@crossub.com.au)  
+Website: [www.crossub.com](https://www.crossub.com/)
+
+## Questions people often ask
+
+### Does Crossub automatically send tenant information to Super Mover?
+
+No. Crossub sends a SuperMover referral only after the tenant actively opts in through the separate notice in the Tenant Portal. Having a tenancy or Crossub account alone does not trigger a referral.
+
+### What information does Crossub send to Super Mover?
+
+Only the information identified in the opt-in notice and needed for the requested referral. The notice must show the fields before the tenant confirms; those fields may include contact and move-in details.
+
+### Where is Crossub data hosted?
+
+Crossub's primary application hosting and database infrastructure use AWS in Australia. Some AI, technology-provider processing and authorised operational access may occur overseas, including in Malaysia and the United States.
+
+### How can I access or correct my information?
+
+Email info@crossub.com.au with “Privacy Request” in the subject line. If an agency controls the information, Crossub may coordinate your request with that agency.
+
+---
+
+**Before approval for the live website:** confirm the actual SuperMover API payload and checkbox behaviour; verify the phone/postal privacy contact details; confirm all subprocessors and countries, including AI retention settings; document significant automated decisions before 10 December 2026 if applicable; and have Australian/New Zealand counsel review the final copy.
